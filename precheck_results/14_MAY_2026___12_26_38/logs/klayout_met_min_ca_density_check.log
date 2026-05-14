@@ -1,0 +1,79 @@
+"polygons" in: met_min_ca_density.lydrc:35
+    Polygons (raw): 1133882 (flat)  1878 (hierarchical)
+    Elapsed: 0.120s  Memory: 763.00M
+"polygons" in: met_min_ca_density.lydrc:36
+    Polygons (raw): 3936951 (flat)  1809 (hierarchical)
+    Elapsed: 0.060s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:38
+    Polygons (raw): 999546 (flat)  10428 (hierarchical)
+    Elapsed: 0.060s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:39
+    Polygons (raw): 33458 (flat)  33458 (hierarchical)
+    Elapsed: 0.100s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:41
+    Polygons (raw): 18532 (flat)  18532 (hierarchical)
+    Elapsed: 0.100s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:42
+    Polygons (raw): 26379 (flat)  26379 (hierarchical)
+    Elapsed: 0.090s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:44
+    Polygons (raw): 13492 (flat)  13492 (hierarchical)
+    Elapsed: 0.080s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:45
+    Polygons (raw): 24984 (flat)  24984 (hierarchical)
+    Elapsed: 0.080s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:47
+    Polygons (raw): 3033 (flat)  3033 (hierarchical)
+    Elapsed: 0.080s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:48
+    Polygons (raw): 0 (flat)  0 (hierarchical)
+    Elapsed: 0.020s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:49
+    Polygons (raw): 13570 (flat)  13570 (hierarchical)
+    Elapsed: 0.010s  Memory: 767.00M
+"polygons" in: met_min_ca_density.lydrc:51
+    Polygons (raw): 881 (flat)  881 (hierarchical)
+    Elapsed: 0.000s  Memory: 767.00M
+"input" in: met_min_ca_density.lydrc:53
+    Polygons (raw): 2 (flat)  2 (hierarchical)
+    Elapsed: 0.070s  Memory: 767.00M
+"area" in: met_min_ca_density.lydrc:55
+    Elapsed: 0.110s  Memory: 777.00M
+"polygons" in: met_min_ca_density.lydrc:59
+    Polygons (raw): 1133882 (flat)  1878 (hierarchical)
+    Elapsed: 0.060s  Memory: 777.00M
+"area" in: met_min_ca_density.lydrc:59
+    Elapsed: 8.950s  Memory: 913.00M
+li1_ca_density is 0.8807747313078884
+"polygons" in: met_min_ca_density.lydrc:69
+    Polygons (raw): 999546 (flat)  10428 (hierarchical)
+    Elapsed: 0.080s  Memory: 913.00M
+"area" in: met_min_ca_density.lydrc:69
+    Elapsed: 8.420s  Memory: 923.00M
+m1_ca_density is 0.9535685499348148
+"polygons" in: met_min_ca_density.lydrc:79
+    Polygons (raw): 18532 (flat)  18532 (hierarchical)
+    Elapsed: 0.110s  Memory: 923.00M
+"area" in: met_min_ca_density.lydrc:79
+    Elapsed: 0.260s  Memory: 923.00M
+m2_ca_density is 0.9961108624688667
+"polygons" in: met_min_ca_density.lydrc:89
+    Polygons (raw): 13492 (flat)  13492 (hierarchical)
+    Elapsed: 0.070s  Memory: 923.00M
+"area" in: met_min_ca_density.lydrc:89
+    Elapsed: 0.190s  Memory: 923.00M
+m3_ca_density is 0.9912094080182713
+"polygons" in: met_min_ca_density.lydrc:99
+    Polygons (raw): 3033 (flat)  3033 (hierarchical)
+    Elapsed: 0.070s  Memory: 923.00M
+"area" in: met_min_ca_density.lydrc:99
+    Elapsed: 0.220s  Memory: 923.00M
+m4_ca_density is 0.8323585068785024
+"polygons" in: met_min_ca_density.lydrc:109
+    Polygons (raw): 881 (flat)  881 (hierarchical)
+    Elapsed: 0.000s  Memory: 923.00M
+"area" in: met_min_ca_density.lydrc:109
+    Elapsed: 0.120s  Memory: 923.00M
+m5_ca_density is 0.8292358592777086
+Writing report database: /tmp/tmpb8mubiab/repo/precheck_results/14_MAY_2026___12_26_38/outputs/reports/klayout_met_min_ca_density_check.xml ..
+Total elapsed: 21.460s  Memory: 923.00M

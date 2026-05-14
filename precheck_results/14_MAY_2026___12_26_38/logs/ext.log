@@ -1,0 +1,429 @@
+BEGIN: Thu May 14 12:37:18 2026
+Extracting as digital. Top ports unique.
+
+Magic 8.3 revision 471 - Compiled on Wed Apr 22 16:23:58 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design magicrc.well for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Loading tech file /tmp/tmpb8mubiab/repo/precheck_results/14_MAY_2026___12_26_38/tmp/sky130A.tech
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading "/tmp/tmpb8mubiab/repo/precheck_results/14_MAY_2026___12_26_38/tmp/ext/abstract.tcl" from command line.
+Abstracting
+CIF input style is now "sky130()"
+Abstracting /tmp/tmpb8mubiab/repo/gds/user_project_wrapper.gds
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: user_project_wrapper
+Reading "YP_sky130_ef_sc_hd__decap_12".
+Reading "YP_sky130_fd_sc_hd__decap_3".
+Reading "YP_sky130_fd_sc_hd__fill_1".
+Reading "YP_sky130_fd_sc_hd__tapvpwrvgnd_1".
+Reading "YP_sky130_fd_sc_hd__decap_4".
+Reading "YP_sky130_fd_sc_hd__decap_6".
+Reading "YP_sky130_fd_sc_hd__fill_2".
+Reading "YP_sky130_fd_sc_hd__decap_8".
+Reading "YP_sky130_fd_sc_hd__conb_1".
+Reading "YP_sky130_fd_sc_hd__diode_2".
+Reading "YP_sky130_fd_sc_hd__clkbuf_1".
+Reading "YP_sky130_fd_sc_hd__buf_12".
+Reading "YP_sky130_fd_sc_hd__buf_1".
+Reading "YP_sky130_fd_sc_hd__mux2_1".
+Reading "YP_sky130_fd_sc_hd__clkbuf_2".
+Reading "YP_sky130_fd_sc_hd__o21ba_1".
+Reading "YP_sky130_fd_sc_hd__dlygate4sd3_1".
+Reading "YP_sky130_fd_sc_hd__a21oi_1".
+Reading "YP_sky130_fd_sc_hd__and2b_1".
+Reading "YP_sky130_fd_sc_hd__nor3_1".
+Reading "YP_sky130_fd_sc_hd__dfxtp_1".
+Reading "YP_sky130_fd_sc_hd__dfxtp_2".
+Reading "YP_sky130_fd_sc_hd__and3_1".
+Reading "YP_sky130_fd_sc_hd__and4_2".
+Reading "YP_sky130_fd_sc_hd__o21a_1".
+Reading "YP_sky130_fd_sc_hd__and4_4".
+Reading "YP_sky130_fd_sc_hd__and4_1".
+Reading "YP_sky130_fd_sc_hd__a31o_1".
+Reading "YP_sky130_fd_sc_hd__and3b_1".
+Reading "YP_sky130_fd_sc_hd__nand4_1".
+Reading "YP_sky130_fd_sc_hd__and2_1".
+Reading "YP_sky130_fd_sc_hd__nand2_1".
+Reading "YP_sky130_fd_sc_hd__or2_1".
+Reading "YP_sky130_fd_sc_hd__dfxtp_4".
+Reading "YP_sky130_fd_sc_hd__nand3_1".
+Reading "YP_sky130_fd_sc_hd__a21o_1".
+Reading "YP_sky130_fd_sc_hd__nor2_1".
+Reading "YP_sky130_fd_sc_hd__nor4b_1".
+Reading "YP_sky130_fd_sc_hd__and4b_1".
+Reading "YP_sky130_fd_sc_hd__inv_2".
+Reading "YP_sky130_fd_sc_hd__clkbuf_8".
+Reading "YP_sky130_fd_sc_hd__clkinv_2".
+Reading "YP_sky130_fd_sc_hd__clkinv_16".
+Reading "YP_sky130_fd_sc_hd__clkbuf_16".
+Reading "YP_sky130_fd_sc_hd__clkinv_4".
+Reading "YP_sky130_fd_sc_hd__bufinv_16".
+Reading "YP_sky130_fd_sc_hd__mux2_4".
+Reading "user_proj_example".
+    5000 uses
+    10000 uses
+    15000 uses
+    20000 uses
+    25000 uses
+    30000 uses
+    35000 uses
+    40000 uses
+    45000 uses
+    50000 uses
+    55000 uses
+    60000 uses
+    65000 uses
+    70000 uses
+    75000 uses
+    80000 uses
+    85000 uses
+    90000 uses
+    95000 uses
+    100000 uses
+    105000 uses
+    110000 uses
+    115000 uses
+    120000 uses
+    125000 uses
+    130000 uses
+    135000 uses
+    140000 uses
+    145000 uses
+    150000 uses
+    155000 uses
+    160000 uses
+    165000 uses
+    170000 uses
+    175000 uses
+    180000 uses
+    185000 uses
+    190000 uses
+    195000 uses
+    200000 uses
+    205000 uses
+    210000 uses
+    215000 uses
+    220000 uses
+    225000 uses
+    230000 uses
+    235000 uses
+    240000 uses
+    245000 uses
+Reading "user_project_wrapper".
+
+TIME: read GDS: 00:00:06 
+
+
+TIME: create subcut: 00:00:00 
+
+Abstracting YP_sky130_fd_sc_hd__fill_1
+instance count:0 port count:5
+Abstracting YP_sky130_fd_sc_hd__fill_2
+instance count:0 port count:5
+Abstracting YP_sky130_fd_sc_hd__tapvpwrvgnd_1
+instance count:0 port count:3
+
+TIME: create abstract: 00:00:00 
+
+Using technology "sky130A", version 1.0.493
+
+Magic 8.3 revision 471 - Compiled on Wed Apr 22 16:23:58 UTC 2026.
+Starting magic under Tcl interpreter
+Using the terminal as the console.
+Using NULL graphics device.
+Processing system .magicrc file
+Sourcing design magicrc.well for technology sky130A ...
+2 Magic internal units = 1 Lambda
+Loading tech file /tmp/tmpb8mubiab/repo/precheck_results/14_MAY_2026___12_26_38/tmp/sky130A.tech
+Input style sky130(): scaleFactor=2, multiplier=2
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Scaled tech values by 2 / 1 to match internal grid scaling
+Loading "/tmp/tmpb8mubiab/repo/precheck_results/14_MAY_2026___12_26_38/tmp/ext/extract.tcl" from command line.
+Extracting with top ports unique (digital)
+CIF input style is now "sky130()"
+Flattening 
+
+Extracting /tmp/tmpb8mubiab/repo/gds/user_project_wrapper.gds
+Warning: Calma reading is not undoable!  I hope that's OK.
+Library written using GDS-II Release 3.0
+Library name: user_project_wrapper
+Reading "YP_sky130_ef_sc_hd__decap_12".
+Reading "YP_sky130_fd_sc_hd__decap_3".
+Reading "YP_sky130_fd_sc_hd__fill_1".
+Reading "YP_sky130_fd_sc_hd__tapvpwrvgnd_1".
+Reading "YP_sky130_fd_sc_hd__decap_4".
+Reading "YP_sky130_fd_sc_hd__decap_6".
+Reading "YP_sky130_fd_sc_hd__fill_2".
+Reading "YP_sky130_fd_sc_hd__decap_8".
+Reading "YP_sky130_fd_sc_hd__conb_1".
+Reading "YP_sky130_fd_sc_hd__diode_2".
+Reading "YP_sky130_fd_sc_hd__clkbuf_1".
+Reading "YP_sky130_fd_sc_hd__buf_12".
+Reading "YP_sky130_fd_sc_hd__buf_1".
+Reading "YP_sky130_fd_sc_hd__mux2_1".
+Reading "YP_sky130_fd_sc_hd__clkbuf_2".
+Reading "YP_sky130_fd_sc_hd__o21ba_1".
+Reading "YP_sky130_fd_sc_hd__dlygate4sd3_1".
+Reading "YP_sky130_fd_sc_hd__a21oi_1".
+Reading "YP_sky130_fd_sc_hd__and2b_1".
+Reading "YP_sky130_fd_sc_hd__nor3_1".
+Reading "YP_sky130_fd_sc_hd__dfxtp_1".
+Reading "YP_sky130_fd_sc_hd__dfxtp_2".
+Reading "YP_sky130_fd_sc_hd__and3_1".
+Reading "YP_sky130_fd_sc_hd__and4_2".
+Reading "YP_sky130_fd_sc_hd__o21a_1".
+Reading "YP_sky130_fd_sc_hd__and4_4".
+Reading "YP_sky130_fd_sc_hd__and4_1".
+Reading "YP_sky130_fd_sc_hd__a31o_1".
+Reading "YP_sky130_fd_sc_hd__and3b_1".
+Reading "YP_sky130_fd_sc_hd__nand4_1".
+Reading "YP_sky130_fd_sc_hd__and2_1".
+Reading "YP_sky130_fd_sc_hd__nand2_1".
+Reading "YP_sky130_fd_sc_hd__or2_1".
+Reading "YP_sky130_fd_sc_hd__dfxtp_4".
+Reading "YP_sky130_fd_sc_hd__nand3_1".
+Reading "YP_sky130_fd_sc_hd__a21o_1".
+Reading "YP_sky130_fd_sc_hd__nor2_1".
+Reading "YP_sky130_fd_sc_hd__nor4b_1".
+Reading "YP_sky130_fd_sc_hd__and4b_1".
+Reading "YP_sky130_fd_sc_hd__inv_2".
+Reading "YP_sky130_fd_sc_hd__clkbuf_8".
+Reading "YP_sky130_fd_sc_hd__clkinv_2".
+Reading "YP_sky130_fd_sc_hd__clkinv_16".
+Reading "YP_sky130_fd_sc_hd__clkbuf_16".
+Reading "YP_sky130_fd_sc_hd__clkinv_4".
+Reading "YP_sky130_fd_sc_hd__bufinv_16".
+Reading "YP_sky130_fd_sc_hd__mux2_4".
+Reading "user_proj_example".
+    5000 uses
+    10000 uses
+    15000 uses
+    20000 uses
+    25000 uses
+    30000 uses
+    35000 uses
+    40000 uses
+    45000 uses
+    50000 uses
+    55000 uses
+    60000 uses
+    65000 uses
+    70000 uses
+    75000 uses
+    80000 uses
+    85000 uses
+    90000 uses
+    95000 uses
+    100000 uses
+    105000 uses
+    110000 uses
+    115000 uses
+    120000 uses
+    125000 uses
+    130000 uses
+    135000 uses
+    140000 uses
+    145000 uses
+    150000 uses
+    155000 uses
+    160000 uses
+    165000 uses
+    170000 uses
+    175000 uses
+    180000 uses
+    185000 uses
+    190000 uses
+    195000 uses
+    200000 uses
+    205000 uses
+    210000 uses
+    215000 uses
+    220000 uses
+    225000 uses
+    230000 uses
+    235000 uses
+    240000 uses
+    245000 uses
+Reading "user_project_wrapper".
+
+TIME: read GDS: 00:00:05 
+
+
+TIME: add subcut: 00:00:00 
+
+Abstracting YP_sky130_fd_sc_hd__fill_1
+Abstracting YP_sky130_fd_sc_hd__fill_2
+Abstracting YP_sky130_fd_sc_hd__tapvpwrvgnd_1
+
+TIME: set abstract: 00:00:00 
+
+Processing YP_sky130_fd_sc_hd__decap_3
+Processing YP_sky130_fd_sc_hd__decap_8
+Processing YP_sky130_ef_sc_hd__decap_12
+Processing YP_sky130_fd_sc_hd__conb_1
+Processing YP_sky130_fd_sc_hd__decap_4
+Processing YP_sky130_fd_sc_hd__dlygate4sd3_1
+Processing YP_sky130_fd_sc_hd__diode_2
+Processing YP_sky130_fd_sc_hd__buf_12
+Processing YP_sky130_fd_sc_hd__decap_6
+Processing YP_sky130_fd_sc_hd__clkbuf_1
+Processing YP_sky130_fd_sc_hd__mux2_4
+Processing YP_sky130_fd_sc_hd__buf_1
+Processing YP_sky130_fd_sc_hd__dfxtp_2
+Processing YP_sky130_fd_sc_hd__a21oi_1
+Processing YP_sky130_fd_sc_hd__dfxtp_1
+Processing YP_sky130_fd_sc_hd__clkbuf_2
+Processing YP_sky130_fd_sc_hd__and3_1
+Processing YP_sky130_fd_sc_hd__o21ba_1
+Processing YP_sky130_fd_sc_hd__nor3_1
+Processing YP_sky130_fd_sc_hd__a31o_1
+Processing YP_sky130_fd_sc_hd__dfxtp_4
+Processing YP_sky130_fd_sc_hd__o21a_1
+Processing YP_sky130_fd_sc_hd__and4_2
+Processing YP_sky130_fd_sc_hd__and4_1
+Processing YP_sky130_fd_sc_hd__nand4_1
+Processing YP_sky130_fd_sc_hd__and3b_1
+Processing YP_sky130_fd_sc_hd__and2b_1
+Processing YP_sky130_fd_sc_hd__nand3_1
+Processing YP_sky130_fd_sc_hd__nand2_1
+Processing YP_sky130_fd_sc_hd__a21o_1
+Processing YP_sky130_fd_sc_hd__or2_1
+Processing YP_sky130_fd_sc_hd__clkbuf_8
+Processing YP_sky130_fd_sc_hd__bufinv_16
+Processing YP_sky130_fd_sc_hd__clkinv_4
+Processing YP_sky130_fd_sc_hd__clkbuf_16
+Processing YP_sky130_fd_sc_hd__clkinv_16
+Processing YP_sky130_fd_sc_hd__clkinv_2
+Processing YP_sky130_fd_sc_hd__inv_2
+Processing YP_sky130_fd_sc_hd__nor2_1
+Processing YP_sky130_fd_sc_hd__and4b_1
+Processing YP_sky130_fd_sc_hd__nor4b_1
+Processing YP_sky130_fd_sc_hd__and2_1
+Processing YP_sky130_fd_sc_hd__and4_4
+Processing YP_sky130_fd_sc_hd__mux2_1
+Processing user_proj_example
+Processing user_project_wrapper
+The following types are not handled by extraction and will be treated as non-electrical types:
+    ubm 
+Extraction style is now "ngspice()"
+Extracting YP_sky130_fd_sc_hd__decap_3 into YP_sky130_fd_sc_hd__decap_3.ext:
+YP_sky130_fd_sc_hd__decap_3: 2 warnings
+Extracting YP_sky130_fd_sc_hd__fill_1 into YP_sky130_fd_sc_hd__fill_1.ext:
+Extracting YP_sky130_fd_sc_hd__decap_8 into YP_sky130_fd_sc_hd__decap_8.ext:
+YP_sky130_fd_sc_hd__decap_8: 2 warnings
+Extracting YP_sky130_fd_sc_hd__tapvpwrvgnd_1 into YP_sky130_fd_sc_hd__tapvpwrvgnd_1.ext:
+Extracting YP_sky130_ef_sc_hd__decap_12 into YP_sky130_ef_sc_hd__decap_12.ext:
+YP_sky130_ef_sc_hd__decap_12: 2 warnings
+Extracting YP_sky130_fd_sc_hd__conb_1 into YP_sky130_fd_sc_hd__conb_1.ext:
+Extracting YP_sky130_fd_sc_hd__decap_4 into YP_sky130_fd_sc_hd__decap_4.ext:
+YP_sky130_fd_sc_hd__decap_4: 2 warnings
+Extracting YP_sky130_fd_sc_hd__fill_2 into YP_sky130_fd_sc_hd__fill_2.ext:
+Extracting YP_sky130_fd_sc_hd__dlygate4sd3_1 into YP_sky130_fd_sc_hd__dlygate4sd3_1.ext:
+Extracting YP_sky130_fd_sc_hd__diode_2 into YP_sky130_fd_sc_hd__diode_2.ext:
+YP_sky130_fd_sc_hd__diode_2: 1 warning
+Extracting YP_sky130_fd_sc_hd__buf_12 into YP_sky130_fd_sc_hd__buf_12.ext:
+Extracting YP_sky130_fd_sc_hd__decap_6 into YP_sky130_fd_sc_hd__decap_6.ext:
+YP_sky130_fd_sc_hd__decap_6: 2 warnings
+Extracting YP_sky130_fd_sc_hd__clkbuf_1 into YP_sky130_fd_sc_hd__clkbuf_1.ext:
+Extracting YP_sky130_fd_sc_hd__mux2_4 into YP_sky130_fd_sc_hd__mux2_4.ext:
+Extracting YP_sky130_fd_sc_hd__buf_1 into YP_sky130_fd_sc_hd__buf_1.ext:
+Extracting YP_sky130_fd_sc_hd__dfxtp_2 into YP_sky130_fd_sc_hd__dfxtp_2.ext:
+Extracting YP_sky130_fd_sc_hd__a21oi_1 into YP_sky130_fd_sc_hd__a21oi_1.ext:
+Extracting YP_sky130_fd_sc_hd__dfxtp_1 into YP_sky130_fd_sc_hd__dfxtp_1.ext:
+Extracting YP_sky130_fd_sc_hd__clkbuf_2 into YP_sky130_fd_sc_hd__clkbuf_2.ext:
+Extracting YP_sky130_fd_sc_hd__and3_1 into YP_sky130_fd_sc_hd__and3_1.ext:
+Extracting YP_sky130_fd_sc_hd__o21ba_1 into YP_sky130_fd_sc_hd__o21ba_1.ext:
+Extracting YP_sky130_fd_sc_hd__nor3_1 into YP_sky130_fd_sc_hd__nor3_1.ext:
+Extracting YP_sky130_fd_sc_hd__a31o_1 into YP_sky130_fd_sc_hd__a31o_1.ext:
+Extracting YP_sky130_fd_sc_hd__dfxtp_4 into YP_sky130_fd_sc_hd__dfxtp_4.ext:
+Extracting YP_sky130_fd_sc_hd__o21a_1 into YP_sky130_fd_sc_hd__o21a_1.ext:
+Extracting YP_sky130_fd_sc_hd__and4_2 into YP_sky130_fd_sc_hd__and4_2.ext:
+Extracting YP_sky130_fd_sc_hd__and4_1 into YP_sky130_fd_sc_hd__and4_1.ext:
+Extracting YP_sky130_fd_sc_hd__nand4_1 into YP_sky130_fd_sc_hd__nand4_1.ext:
+Extracting YP_sky130_fd_sc_hd__and3b_1 into YP_sky130_fd_sc_hd__and3b_1.ext:
+Extracting YP_sky130_fd_sc_hd__and2b_1 into YP_sky130_fd_sc_hd__and2b_1.ext:
+Extracting YP_sky130_fd_sc_hd__nand3_1 into YP_sky130_fd_sc_hd__nand3_1.ext:
+Extracting YP_sky130_fd_sc_hd__nand2_1 into YP_sky130_fd_sc_hd__nand2_1.ext:
+Extracting YP_sky130_fd_sc_hd__a21o_1 into YP_sky130_fd_sc_hd__a21o_1.ext:
+Extracting YP_sky130_fd_sc_hd__or2_1 into YP_sky130_fd_sc_hd__or2_1.ext:
+Extracting YP_sky130_fd_sc_hd__clkbuf_8 into YP_sky130_fd_sc_hd__clkbuf_8.ext:
+Extracting YP_sky130_fd_sc_hd__bufinv_16 into YP_sky130_fd_sc_hd__bufinv_16.ext:
+Extracting YP_sky130_fd_sc_hd__clkinv_4 into YP_sky130_fd_sc_hd__clkinv_4.ext:
+Extracting YP_sky130_fd_sc_hd__clkbuf_16 into YP_sky130_fd_sc_hd__clkbuf_16.ext:
+Extracting YP_sky130_fd_sc_hd__clkinv_16 into YP_sky130_fd_sc_hd__clkinv_16.ext:
+Extracting YP_sky130_fd_sc_hd__clkinv_2 into YP_sky130_fd_sc_hd__clkinv_2.ext:
+Extracting YP_sky130_fd_sc_hd__inv_2 into YP_sky130_fd_sc_hd__inv_2.ext:
+Extracting YP_sky130_fd_sc_hd__nor2_1 into YP_sky130_fd_sc_hd__nor2_1.ext:
+Extracting YP_sky130_fd_sc_hd__and4b_1 into YP_sky130_fd_sc_hd__and4b_1.ext:
+Extracting YP_sky130_fd_sc_hd__nor4b_1 into YP_sky130_fd_sc_hd__nor4b_1.ext:
+Extracting YP_sky130_fd_sc_hd__and2_1 into YP_sky130_fd_sc_hd__and2_1.ext:
+Extracting YP_sky130_fd_sc_hd__and4_4 into YP_sky130_fd_sc_hd__and4_4.ext:
+Extracting YP_sky130_fd_sc_hd__mux2_1 into YP_sky130_fd_sc_hd__mux2_1.ext:
+Extracting user_proj_example into user_proj_example.ext:
+Extracting user_project_wrapper into user_project_wrapper.ext:
+Total of 11 warnings.
+
+TIME: extract: 00:03:29 
+
+Devs merged: 0
+Devs merged: 0
+Devs merged: 0
+Devs merged: 0
+Devs merged: 0
+Devs merged: 0
+Devs merged: 0
+Devs merged: 2
+Devs merged: 2
+Devs merged: 2
+Devs merged: 2
+Devs merged: 2
+Devs merged: 30
+Devs merged: 30
+Devs merged: 30
+Devs merged: 30
+Devs merged: 30
+Devs merged: 30
+Devs merged: 30
+Devs merged: 33
+Devs merged: 33
+Devs merged: 77
+Devs merged: 77
+Devs merged: 85
+Devs merged: 85
+Devs merged: 101
+Devs merged: 103
+Devs merged: 103
+Devs merged: 139
+Devs merged: 141
+Devs merged: 141
+Devs merged: 147
+Devs merged: 153
+Devs merged: 153
+Devs merged: 153
+Devs merged: 153
+Devs merged: 153
+Devs merged: 155
+Devs merged: 155
+Devs merged: 155
+Devs merged: 155
+Devs merged: 155
+Devs merged: 193
+Devs merged: 199
+Devs merged: 199
+Devs merged: 199
+exttospice finished.
+
+TIME: netlist: 00:00:17 
+
+Using technology "sky130A", version 1.0.493
+END: Thu May 14 12:41:28 2026
+Runtime: 0:04:10 (hh:mm:ss)
