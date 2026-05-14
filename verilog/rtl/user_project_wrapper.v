@@ -20,21 +20,24 @@ module user_project_wrapper #(
     input user_clock2,
     output [2:0] user_irq
 );
-    ucb_top mprj (
-`ifdef USE_POWER_PINS
-        .VPWR(vccd1),
-        .VGND(vssd1),
-`endif
-        .clk(wb_clk_i),
-        .rst_n(la_data_in[127]),
-        .start(la_data_in[0]),
-        .reward_valid(la_data_in[1]),
-        .reward_arm(la_data_in[7:2]),
-        .reward_val(la_data_in[23:8]),
-        .selected_arm(io_out[5:0]),
-        .valid_out(io_out[6])
+    user_proj_example mprj (
+        .wb_clk_i(wb_clk_i),
+        .wb_rst_i(wb_rst_i),
+        .wbs_stb_i(wbs_stb_i),
+        .wbs_cyc_i(wbs_cyc_i),
+        .wbs_we_i(wbs_we_i),
+        .wbs_sel_i(wbs_sel_i),
+        .wbs_dat_i(wbs_dat_i),
+        .wbs_adr_i(wbs_adr_i),
+        .wbs_ack_o(wbs_ack_o),
+        .wbs_dat_o(wbs_dat_o),
+        .la_data_in(la_data_in),
+        .la_data_out(la_data_out),
+        .la_oenb(la_oenb),
+        .io_in(io_in),
+        .io_out(io_out),
+        .io_oeb(io_oeb),
+        .irq(user_irq)
     );
-    assign io_oeb[6:0] = 7'b0;
-    assign io_oeb[37:7] = 31'h7FFFFFFF;
 endmodule
 `default_nettype wire

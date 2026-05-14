@@ -1,0 +1,9 @@
+magic
+tech sky130B
+timestamp 1756970231
+<< properties >>
+string GDS_END 94762914
+string GDS_FILE $PDKPATH/libs.ref/sky130_fd_io/gds/sky130_fd_io.gds
+string GDS_START 94747472
+string path 0.175 3.575 0.175 49.225 
+<< end >>

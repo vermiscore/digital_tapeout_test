@@ -5,10 +5,10 @@ Clock Skew (Hold)
 ======================= min_ss_100C_1v60 Corner ===================================
 
 Clock clk
-7.691626 source latency mprj/_306_/CLK ^
--8.616487 target latency mprj/_312_/CLK ^
+7.049345 source latency mprj/_223_/CLK ^
+-7.987954 target latency mprj/_214_/CLK ^
 -0.250000 clock uncertainty
--0.920388 CRPR
+-0.921782 CRPR
 --------------
--2.095248 hold skew
+-2.110391 hold skew
 

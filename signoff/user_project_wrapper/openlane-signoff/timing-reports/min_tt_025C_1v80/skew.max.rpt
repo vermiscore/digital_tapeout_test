@@ -5,10 +5,10 @@ Clock Skew (Setup)
 ======================= min_tt_025C_1v80 Corner ===================================
 
 Clock clk
-9.235883 source latency mprj/_296_/CLK ^
--6.320013 target latency mprj/_328_/CLK ^
+9.193708 source latency mprj/_220_/CLK ^
+-5.993831 target latency mprj/_219_/CLK ^
 0.250000 clock uncertainty
 0.000000 CRPR
 --------------
-3.165870 setup skew
+3.449877 setup skew
 

@@ -1,0 +1,33 @@
+{
+    "DESIGN_NAME": "ucb_top",
+    "VERILOG_FILES": [
+        "dir::../../verilog/rtl/approx_ln.v",
+        "dir::../../verilog/rtl/approx_sqrt.v",
+        "dir::../../verilog/rtl/reg_bank.v",
+        "dir::../../verilog/rtl/argmax.v",
+        "dir::../../verilog/rtl/score_engine.v",
+        "dir::../../verilog/rtl/ucb_top.v"
+    ],
+    "CLOCK_PORT": "clk",
+    "CLOCK_PERIOD": 100.0,
+    "PDK": "sky130A",
+    "STD_CELL_LIBRARY": "sky130_fd_sc_hd",
+    "FP_SIZING": "relative",
+    "FP_PDN_VPITCH": 180,
+    "FP_PDN_HPITCH": 180,
+    "FP_PDN_VOFFSET": 5,
+    "FP_PDN_HOFFSET": 5,
+    "KLAYOUT_DRC_OPTIONS": {
+        "feol": true,
+        "beol": true,
+        "offgrid": true,
+        "floating_metal": false,
+        "seal": false,
+        "io_sites": false,
+        "corner_sites": false,
+        "unselected_metal": false
+    },
+    "FP_CORE_UTIL": 40,
+    "GRT_ADJUSTMENT": 0.3,
+    "VERILOG_POWER_DEFINE": "USE_POWER_PINS"
+}

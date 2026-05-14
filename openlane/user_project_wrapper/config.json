@@ -17,38 +17,29 @@
     "RUN_IRDROP_REPORT": false,
     "ERROR_ON_SYNTH_CHECKS": false,
     "MACROS": {
-        "ucb_top": {
+        "user_proj_example": {
             "gds": [
-                "dir::../../gds/ucb_top.gds"
+                "dir::../../gds/user_proj_example.gds"
             ],
             "lef": [
-                "dir::../../lef/ucb_top.lef"
+                "dir::../../lef/user_proj_example.lef"
             ],
             "instances": {
                 "mprj": {
-                    "location": [
-                        175,
-                        30
-                    ],
+                    "location": [60, 60],
                     "orientation": "N"
                 }
             },
             "nl": [
-                "dir::../../verilog/gl/ucb_top.v"
+                "dir::../../verilog/gl/user_proj_example.v"
             ],
             "spef": {
-                "min_*": [
-                    "dir::../../spef/multicorner/ucb_top.min.spef"
-                ],
-                "nom_*": [
-                    "dir::../../spef/multicorner/ucb_top.nom.spef"
-                ],
-                "max_*": [
-                    "dir::../../spef/multicorner/ucb_top.max.spef"
-                ]
+                "min_*": ["dir::../../spef/multicorner/user_proj_example.min.spef"],
+                "nom_*": ["dir::../../spef/multicorner/user_proj_example.nom.spef"],
+                "max_*": ["dir::../../spef/multicorner/user_proj_example.max.spef"]
             },
             "lib": {
-                "*": "dir::../../lib/ucb_top.lib"
+                "*": "dir::../../lib/user_proj_example.lib"
             }
         }
     },
@@ -66,25 +57,10 @@
     "MAX_TRANSITION_CONSTRAINT": 1.5,
     "DESIGN_NAME": "user_project_wrapper",
     "FP_SIZING": "absolute",
-    "DIE_AREA": [
-        0,
-        0,
-        2920,
-        3520
-    ],
+    "DIE_AREA": [0, 0, 2920, 3520],
     "FP_DEF_TEMPLATE": "dir::fixed_dont_change/user_project_wrapper.def",
-    "VDD_NETS": [
-        "vccd1",
-        "vccd2",
-        "vdda1",
-        "vdda2"
-    ],
-    "GND_NETS": [
-        "vssd1",
-        "vssd2",
-        "vssa1",
-        "vssa2"
-    ],
+    "VDD_NETS": ["vccd1", "vccd2", "vdda1", "vdda2"],
+    "GND_NETS": ["vssd1", "vssd2", "vssa1", "vssa2"],
     "FP_PDN_CORE_RING": true,
     "FP_PDN_CORE_RING_VWIDTH": 3.1,
     "FP_PDN_CORE_RING_HWIDTH": 3.1,
@@ -97,11 +73,8 @@
     "MAGIC_DEF_LABELS": false,
     "CLOCK_PERIOD": 25,
     "MAGIC_ZEROIZE_ORIGIN": false,
-    "meta": {
-        "version": 2
-    },
     "EXTRA_VERILOG_MODELS": [
-        "dir::../../verilog/gl/ucb_top.v"
+        "dir::../../verilog/gl/user_proj_example.v"
     ],
     "ERROR_ON_NL_ASSIGN_STATEMENTS": false,
     "ERROR_ON_UNMAPPED_CELLS": false,
@@ -120,5 +93,6 @@
     "VERILOG_POWER_DEFINE": "USE_POWER_PINS",
     "PDN_MACRO_CONNECTIONS": [
         "mprj vccd1 vssd1 vccd1 vssd1"
-    ]
+    ],
+    "meta": {"version": 2}
 }

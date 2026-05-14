@@ -1,547 +1,1120 @@
 
-Cell user_proj_example (0) disconnected node: io_in[0]
-Cell user_proj_example (0) disconnected node: io_in[10]
-Cell user_proj_example (0) disconnected node: io_in[11]
-Cell user_proj_example (0) disconnected node: io_in[12]
-Cell user_proj_example (0) disconnected node: io_in[13]
-Cell user_proj_example (0) disconnected node: io_in[14]
-Cell user_proj_example (0) disconnected node: io_in[15]
-Cell user_proj_example (0) disconnected node: io_in[1]
-Cell user_proj_example (0) disconnected node: io_in[2]
-Cell user_proj_example (0) disconnected node: io_in[3]
-Cell user_proj_example (0) disconnected node: io_in[4]
-Cell user_proj_example (0) disconnected node: io_in[5]
-Cell user_proj_example (0) disconnected node: io_in[6]
-Cell user_proj_example (0) disconnected node: io_in[7]
-Cell user_proj_example (0) disconnected node: io_in[8]
-Cell user_proj_example (0) disconnected node: io_in[9]
-Cell user_proj_example (0) disconnected node: io_oeb[0]
-Cell user_proj_example (0) disconnected node: io_oeb[10]
-Cell user_proj_example (0) disconnected node: io_oeb[11]
-Cell user_proj_example (0) disconnected node: io_oeb[12]
-Cell user_proj_example (0) disconnected node: io_oeb[13]
-Cell user_proj_example (0) disconnected node: io_oeb[14]
-Cell user_proj_example (0) disconnected node: io_oeb[15]
-Cell user_proj_example (0) disconnected node: io_oeb[1]
-Cell user_proj_example (0) disconnected node: io_oeb[2]
-Cell user_proj_example (0) disconnected node: io_oeb[3]
-Cell user_proj_example (0) disconnected node: io_oeb[4]
-Cell user_proj_example (0) disconnected node: io_oeb[5]
-Cell user_proj_example (0) disconnected node: io_oeb[6]
-Cell user_proj_example (0) disconnected node: io_oeb[7]
-Cell user_proj_example (0) disconnected node: io_oeb[8]
-Cell user_proj_example (0) disconnected node: io_oeb[9]
-Cell user_proj_example (0) disconnected node: io_out[0]
-Cell user_proj_example (0) disconnected node: io_out[10]
-Cell user_proj_example (0) disconnected node: io_out[11]
-Cell user_proj_example (0) disconnected node: io_out[12]
-Cell user_proj_example (0) disconnected node: io_out[13]
-Cell user_proj_example (0) disconnected node: io_out[14]
-Cell user_proj_example (0) disconnected node: io_out[15]
-Cell user_proj_example (0) disconnected node: io_out[1]
-Cell user_proj_example (0) disconnected node: io_out[2]
-Cell user_proj_example (0) disconnected node: io_out[3]
-Cell user_proj_example (0) disconnected node: io_out[4]
-Cell user_proj_example (0) disconnected node: io_out[5]
-Cell user_proj_example (0) disconnected node: io_out[6]
-Cell user_proj_example (0) disconnected node: io_out[7]
-Cell user_proj_example (0) disconnected node: io_out[8]
-Cell user_proj_example (0) disconnected node: io_out[9]
-Cell user_proj_example (0) disconnected node: irq[0]
-Cell user_proj_example (0) disconnected node: irq[1]
-Cell user_proj_example (0) disconnected node: irq[2]
-Cell user_proj_example (0) disconnected node: la_data_in[0]
-Cell user_proj_example (0) disconnected node: la_data_in[100]
-Cell user_proj_example (0) disconnected node: la_data_in[101]
-Cell user_proj_example (0) disconnected node: la_data_in[102]
-Cell user_proj_example (0) disconnected node: la_data_in[103]
-Cell user_proj_example (0) disconnected node: la_data_in[104]
-Cell user_proj_example (0) disconnected node: la_data_in[105]
-Cell user_proj_example (0) disconnected node: la_data_in[106]
-Cell user_proj_example (0) disconnected node: la_data_in[107]
-Cell user_proj_example (0) disconnected node: la_data_in[108]
-Cell user_proj_example (0) disconnected node: la_data_in[109]
-Cell user_proj_example (0) disconnected node: la_data_in[10]
-Cell user_proj_example (0) disconnected node: la_data_in[110]
-Cell user_proj_example (0) disconnected node: la_data_in[111]
-Cell user_proj_example (0) disconnected node: la_data_in[112]
-Cell user_proj_example (0) disconnected node: la_data_in[113]
-Cell user_proj_example (0) disconnected node: la_data_in[114]
-Cell user_proj_example (0) disconnected node: la_data_in[115]
-Cell user_proj_example (0) disconnected node: la_data_in[116]
-Cell user_proj_example (0) disconnected node: la_data_in[117]
-Cell user_proj_example (0) disconnected node: la_data_in[118]
-Cell user_proj_example (0) disconnected node: la_data_in[119]
-Cell user_proj_example (0) disconnected node: la_data_in[11]
-Cell user_proj_example (0) disconnected node: la_data_in[120]
-Cell user_proj_example (0) disconnected node: la_data_in[121]
-Cell user_proj_example (0) disconnected node: la_data_in[122]
-Cell user_proj_example (0) disconnected node: la_data_in[123]
-Cell user_proj_example (0) disconnected node: la_data_in[124]
-Cell user_proj_example (0) disconnected node: la_data_in[125]
-Cell user_proj_example (0) disconnected node: la_data_in[126]
-Cell user_proj_example (0) disconnected node: la_data_in[127]
-Cell user_proj_example (0) disconnected node: la_data_in[12]
-Cell user_proj_example (0) disconnected node: la_data_in[13]
-Cell user_proj_example (0) disconnected node: la_data_in[14]
-Cell user_proj_example (0) disconnected node: la_data_in[15]
-Cell user_proj_example (0) disconnected node: la_data_in[16]
-Cell user_proj_example (0) disconnected node: la_data_in[17]
-Cell user_proj_example (0) disconnected node: la_data_in[18]
-Cell user_proj_example (0) disconnected node: la_data_in[19]
-Cell user_proj_example (0) disconnected node: la_data_in[1]
-Cell user_proj_example (0) disconnected node: la_data_in[20]
-Cell user_proj_example (0) disconnected node: la_data_in[21]
-Cell user_proj_example (0) disconnected node: la_data_in[22]
-Cell user_proj_example (0) disconnected node: la_data_in[23]
-Cell user_proj_example (0) disconnected node: la_data_in[24]
-Cell user_proj_example (0) disconnected node: la_data_in[25]
-Cell user_proj_example (0) disconnected node: la_data_in[26]
-Cell user_proj_example (0) disconnected node: la_data_in[27]
-Cell user_proj_example (0) disconnected node: la_data_in[28]
-Cell user_proj_example (0) disconnected node: la_data_in[29]
-Cell user_proj_example (0) disconnected node: la_data_in[2]
-Cell user_proj_example (0) disconnected node: la_data_in[30]
-Cell user_proj_example (0) disconnected node: la_data_in[31]
-Cell user_proj_example (0) disconnected node: la_data_in[32]
-Cell user_proj_example (0) disconnected node: la_data_in[33]
-Cell user_proj_example (0) disconnected node: la_data_in[34]
-Cell user_proj_example (0) disconnected node: la_data_in[35]
-Cell user_proj_example (0) disconnected node: la_data_in[36]
-Cell user_proj_example (0) disconnected node: la_data_in[37]
-Cell user_proj_example (0) disconnected node: la_data_in[38]
-Cell user_proj_example (0) disconnected node: la_data_in[39]
-Cell user_proj_example (0) disconnected node: la_data_in[3]
-Cell user_proj_example (0) disconnected node: la_data_in[40]
-Cell user_proj_example (0) disconnected node: la_data_in[41]
-Cell user_proj_example (0) disconnected node: la_data_in[42]
-Cell user_proj_example (0) disconnected node: la_data_in[43]
-Cell user_proj_example (0) disconnected node: la_data_in[44]
-Cell user_proj_example (0) disconnected node: la_data_in[45]
-Cell user_proj_example (0) disconnected node: la_data_in[46]
-Cell user_proj_example (0) disconnected node: la_data_in[47]
-Cell user_proj_example (0) disconnected node: la_data_in[48]
-Cell user_proj_example (0) disconnected node: la_data_in[49]
-Cell user_proj_example (0) disconnected node: la_data_in[4]
-Cell user_proj_example (0) disconnected node: la_data_in[50]
-Cell user_proj_example (0) disconnected node: la_data_in[51]
-Cell user_proj_example (0) disconnected node: la_data_in[52]
-Cell user_proj_example (0) disconnected node: la_data_in[53]
-Cell user_proj_example (0) disconnected node: la_data_in[54]
-Cell user_proj_example (0) disconnected node: la_data_in[55]
-Cell user_proj_example (0) disconnected node: la_data_in[56]
-Cell user_proj_example (0) disconnected node: la_data_in[57]
-Cell user_proj_example (0) disconnected node: la_data_in[58]
-Cell user_proj_example (0) disconnected node: la_data_in[59]
-Cell user_proj_example (0) disconnected node: la_data_in[5]
-Cell user_proj_example (0) disconnected node: la_data_in[60]
-Cell user_proj_example (0) disconnected node: la_data_in[61]
-Cell user_proj_example (0) disconnected node: la_data_in[62]
-Cell user_proj_example (0) disconnected node: la_data_in[63]
-Cell user_proj_example (0) disconnected node: la_data_in[64]
-Cell user_proj_example (0) disconnected node: la_data_in[65]
-Cell user_proj_example (0) disconnected node: la_data_in[66]
-Cell user_proj_example (0) disconnected node: la_data_in[67]
-Cell user_proj_example (0) disconnected node: la_data_in[68]
-Cell user_proj_example (0) disconnected node: la_data_in[69]
-Cell user_proj_example (0) disconnected node: la_data_in[6]
-Cell user_proj_example (0) disconnected node: la_data_in[70]
-Cell user_proj_example (0) disconnected node: la_data_in[71]
-Cell user_proj_example (0) disconnected node: la_data_in[72]
-Cell user_proj_example (0) disconnected node: la_data_in[73]
-Cell user_proj_example (0) disconnected node: la_data_in[74]
-Cell user_proj_example (0) disconnected node: la_data_in[75]
-Cell user_proj_example (0) disconnected node: la_data_in[76]
-Cell user_proj_example (0) disconnected node: la_data_in[77]
-Cell user_proj_example (0) disconnected node: la_data_in[78]
-Cell user_proj_example (0) disconnected node: la_data_in[79]
-Cell user_proj_example (0) disconnected node: la_data_in[7]
-Cell user_proj_example (0) disconnected node: la_data_in[80]
-Cell user_proj_example (0) disconnected node: la_data_in[81]
-Cell user_proj_example (0) disconnected node: la_data_in[82]
-Cell user_proj_example (0) disconnected node: la_data_in[83]
-Cell user_proj_example (0) disconnected node: la_data_in[84]
-Cell user_proj_example (0) disconnected node: la_data_in[85]
-Cell user_proj_example (0) disconnected node: la_data_in[86]
-Cell user_proj_example (0) disconnected node: la_data_in[87]
-Cell user_proj_example (0) disconnected node: la_data_in[88]
-Cell user_proj_example (0) disconnected node: la_data_in[89]
-Cell user_proj_example (0) disconnected node: la_data_in[8]
-Cell user_proj_example (0) disconnected node: la_data_in[90]
-Cell user_proj_example (0) disconnected node: la_data_in[91]
-Cell user_proj_example (0) disconnected node: la_data_in[92]
-Cell user_proj_example (0) disconnected node: la_data_in[93]
-Cell user_proj_example (0) disconnected node: la_data_in[94]
-Cell user_proj_example (0) disconnected node: la_data_in[95]
-Cell user_proj_example (0) disconnected node: la_data_in[96]
-Cell user_proj_example (0) disconnected node: la_data_in[97]
-Cell user_proj_example (0) disconnected node: la_data_in[98]
-Cell user_proj_example (0) disconnected node: la_data_in[99]
-Cell user_proj_example (0) disconnected node: la_data_in[9]
-Cell user_proj_example (0) disconnected node: la_data_out[0]
-Cell user_proj_example (0) disconnected node: la_data_out[100]
-Cell user_proj_example (0) disconnected node: la_data_out[101]
-Cell user_proj_example (0) disconnected node: la_data_out[102]
-Cell user_proj_example (0) disconnected node: la_data_out[103]
-Cell user_proj_example (0) disconnected node: la_data_out[104]
-Cell user_proj_example (0) disconnected node: la_data_out[105]
-Cell user_proj_example (0) disconnected node: la_data_out[106]
-Cell user_proj_example (0) disconnected node: la_data_out[107]
-Cell user_proj_example (0) disconnected node: la_data_out[108]
-Cell user_proj_example (0) disconnected node: la_data_out[109]
-Cell user_proj_example (0) disconnected node: la_data_out[10]
-Cell user_proj_example (0) disconnected node: la_data_out[110]
-Cell user_proj_example (0) disconnected node: la_data_out[111]
-Cell user_proj_example (0) disconnected node: la_data_out[112]
-Cell user_proj_example (0) disconnected node: la_data_out[113]
-Cell user_proj_example (0) disconnected node: la_data_out[114]
-Cell user_proj_example (0) disconnected node: la_data_out[115]
-Cell user_proj_example (0) disconnected node: la_data_out[116]
-Cell user_proj_example (0) disconnected node: la_data_out[117]
-Cell user_proj_example (0) disconnected node: la_data_out[118]
-Cell user_proj_example (0) disconnected node: la_data_out[119]
-Cell user_proj_example (0) disconnected node: la_data_out[11]
-Cell user_proj_example (0) disconnected node: la_data_out[120]
-Cell user_proj_example (0) disconnected node: la_data_out[121]
-Cell user_proj_example (0) disconnected node: la_data_out[122]
-Cell user_proj_example (0) disconnected node: la_data_out[123]
-Cell user_proj_example (0) disconnected node: la_data_out[124]
-Cell user_proj_example (0) disconnected node: la_data_out[125]
-Cell user_proj_example (0) disconnected node: la_data_out[126]
-Cell user_proj_example (0) disconnected node: la_data_out[127]
-Cell user_proj_example (0) disconnected node: la_data_out[12]
-Cell user_proj_example (0) disconnected node: la_data_out[13]
-Cell user_proj_example (0) disconnected node: la_data_out[14]
-Cell user_proj_example (0) disconnected node: la_data_out[15]
-Cell user_proj_example (0) disconnected node: la_data_out[16]
-Cell user_proj_example (0) disconnected node: la_data_out[17]
-Cell user_proj_example (0) disconnected node: la_data_out[18]
-Cell user_proj_example (0) disconnected node: la_data_out[19]
-Cell user_proj_example (0) disconnected node: la_data_out[1]
-Cell user_proj_example (0) disconnected node: la_data_out[20]
-Cell user_proj_example (0) disconnected node: la_data_out[21]
-Cell user_proj_example (0) disconnected node: la_data_out[22]
-Cell user_proj_example (0) disconnected node: la_data_out[23]
-Cell user_proj_example (0) disconnected node: la_data_out[24]
-Cell user_proj_example (0) disconnected node: la_data_out[25]
-Cell user_proj_example (0) disconnected node: la_data_out[26]
-Cell user_proj_example (0) disconnected node: la_data_out[27]
-Cell user_proj_example (0) disconnected node: la_data_out[28]
-Cell user_proj_example (0) disconnected node: la_data_out[29]
-Cell user_proj_example (0) disconnected node: la_data_out[2]
-Cell user_proj_example (0) disconnected node: la_data_out[30]
-Cell user_proj_example (0) disconnected node: la_data_out[31]
-Cell user_proj_example (0) disconnected node: la_data_out[32]
-Cell user_proj_example (0) disconnected node: la_data_out[33]
-Cell user_proj_example (0) disconnected node: la_data_out[34]
-Cell user_proj_example (0) disconnected node: la_data_out[35]
-Cell user_proj_example (0) disconnected node: la_data_out[36]
-Cell user_proj_example (0) disconnected node: la_data_out[37]
-Cell user_proj_example (0) disconnected node: la_data_out[38]
-Cell user_proj_example (0) disconnected node: la_data_out[39]
-Cell user_proj_example (0) disconnected node: la_data_out[3]
-Cell user_proj_example (0) disconnected node: la_data_out[40]
-Cell user_proj_example (0) disconnected node: la_data_out[41]
-Cell user_proj_example (0) disconnected node: la_data_out[42]
-Cell user_proj_example (0) disconnected node: la_data_out[43]
-Cell user_proj_example (0) disconnected node: la_data_out[44]
-Cell user_proj_example (0) disconnected node: la_data_out[45]
-Cell user_proj_example (0) disconnected node: la_data_out[46]
-Cell user_proj_example (0) disconnected node: la_data_out[47]
-Cell user_proj_example (0) disconnected node: la_data_out[48]
-Cell user_proj_example (0) disconnected node: la_data_out[49]
-Cell user_proj_example (0) disconnected node: la_data_out[4]
-Cell user_proj_example (0) disconnected node: la_data_out[50]
-Cell user_proj_example (0) disconnected node: la_data_out[51]
-Cell user_proj_example (0) disconnected node: la_data_out[52]
-Cell user_proj_example (0) disconnected node: la_data_out[53]
-Cell user_proj_example (0) disconnected node: la_data_out[54]
-Cell user_proj_example (0) disconnected node: la_data_out[55]
-Cell user_proj_example (0) disconnected node: la_data_out[56]
-Cell user_proj_example (0) disconnected node: la_data_out[57]
-Cell user_proj_example (0) disconnected node: la_data_out[58]
-Cell user_proj_example (0) disconnected node: la_data_out[59]
-Cell user_proj_example (0) disconnected node: la_data_out[5]
-Cell user_proj_example (0) disconnected node: la_data_out[60]
-Cell user_proj_example (0) disconnected node: la_data_out[61]
-Cell user_proj_example (0) disconnected node: la_data_out[62]
-Cell user_proj_example (0) disconnected node: la_data_out[63]
-Cell user_proj_example (0) disconnected node: la_data_out[64]
-Cell user_proj_example (0) disconnected node: la_data_out[65]
-Cell user_proj_example (0) disconnected node: la_data_out[66]
-Cell user_proj_example (0) disconnected node: la_data_out[67]
-Cell user_proj_example (0) disconnected node: la_data_out[68]
-Cell user_proj_example (0) disconnected node: la_data_out[69]
-Cell user_proj_example (0) disconnected node: la_data_out[6]
-Cell user_proj_example (0) disconnected node: la_data_out[70]
-Cell user_proj_example (0) disconnected node: la_data_out[71]
-Cell user_proj_example (0) disconnected node: la_data_out[72]
-Cell user_proj_example (0) disconnected node: la_data_out[73]
-Cell user_proj_example (0) disconnected node: la_data_out[74]
-Cell user_proj_example (0) disconnected node: la_data_out[75]
-Cell user_proj_example (0) disconnected node: la_data_out[76]
-Cell user_proj_example (0) disconnected node: la_data_out[77]
-Cell user_proj_example (0) disconnected node: la_data_out[78]
-Cell user_proj_example (0) disconnected node: la_data_out[79]
-Cell user_proj_example (0) disconnected node: la_data_out[7]
-Cell user_proj_example (0) disconnected node: la_data_out[80]
-Cell user_proj_example (0) disconnected node: la_data_out[81]
-Cell user_proj_example (0) disconnected node: la_data_out[82]
-Cell user_proj_example (0) disconnected node: la_data_out[83]
-Cell user_proj_example (0) disconnected node: la_data_out[84]
-Cell user_proj_example (0) disconnected node: la_data_out[85]
-Cell user_proj_example (0) disconnected node: la_data_out[86]
-Cell user_proj_example (0) disconnected node: la_data_out[87]
-Cell user_proj_example (0) disconnected node: la_data_out[88]
-Cell user_proj_example (0) disconnected node: la_data_out[89]
-Cell user_proj_example (0) disconnected node: la_data_out[8]
-Cell user_proj_example (0) disconnected node: la_data_out[90]
-Cell user_proj_example (0) disconnected node: la_data_out[91]
-Cell user_proj_example (0) disconnected node: la_data_out[92]
-Cell user_proj_example (0) disconnected node: la_data_out[93]
-Cell user_proj_example (0) disconnected node: la_data_out[94]
-Cell user_proj_example (0) disconnected node: la_data_out[95]
-Cell user_proj_example (0) disconnected node: la_data_out[96]
-Cell user_proj_example (0) disconnected node: la_data_out[97]
-Cell user_proj_example (0) disconnected node: la_data_out[98]
-Cell user_proj_example (0) disconnected node: la_data_out[99]
-Cell user_proj_example (0) disconnected node: la_data_out[9]
-Cell user_proj_example (0) disconnected node: la_oenb[0]
-Cell user_proj_example (0) disconnected node: la_oenb[100]
-Cell user_proj_example (0) disconnected node: la_oenb[101]
-Cell user_proj_example (0) disconnected node: la_oenb[102]
-Cell user_proj_example (0) disconnected node: la_oenb[103]
-Cell user_proj_example (0) disconnected node: la_oenb[104]
-Cell user_proj_example (0) disconnected node: la_oenb[105]
-Cell user_proj_example (0) disconnected node: la_oenb[106]
-Cell user_proj_example (0) disconnected node: la_oenb[107]
-Cell user_proj_example (0) disconnected node: la_oenb[108]
-Cell user_proj_example (0) disconnected node: la_oenb[109]
-Cell user_proj_example (0) disconnected node: la_oenb[10]
-Cell user_proj_example (0) disconnected node: la_oenb[110]
-Cell user_proj_example (0) disconnected node: la_oenb[111]
-Cell user_proj_example (0) disconnected node: la_oenb[112]
-Cell user_proj_example (0) disconnected node: la_oenb[113]
-Cell user_proj_example (0) disconnected node: la_oenb[114]
-Cell user_proj_example (0) disconnected node: la_oenb[115]
-Cell user_proj_example (0) disconnected node: la_oenb[116]
-Cell user_proj_example (0) disconnected node: la_oenb[117]
-Cell user_proj_example (0) disconnected node: la_oenb[118]
-Cell user_proj_example (0) disconnected node: la_oenb[119]
-Cell user_proj_example (0) disconnected node: la_oenb[11]
-Cell user_proj_example (0) disconnected node: la_oenb[120]
-Cell user_proj_example (0) disconnected node: la_oenb[121]
-Cell user_proj_example (0) disconnected node: la_oenb[122]
-Cell user_proj_example (0) disconnected node: la_oenb[123]
-Cell user_proj_example (0) disconnected node: la_oenb[124]
-Cell user_proj_example (0) disconnected node: la_oenb[125]
-Cell user_proj_example (0) disconnected node: la_oenb[126]
-Cell user_proj_example (0) disconnected node: la_oenb[127]
-Cell user_proj_example (0) disconnected node: la_oenb[12]
-Cell user_proj_example (0) disconnected node: la_oenb[13]
-Cell user_proj_example (0) disconnected node: la_oenb[14]
-Cell user_proj_example (0) disconnected node: la_oenb[15]
-Cell user_proj_example (0) disconnected node: la_oenb[16]
-Cell user_proj_example (0) disconnected node: la_oenb[17]
-Cell user_proj_example (0) disconnected node: la_oenb[18]
-Cell user_proj_example (0) disconnected node: la_oenb[19]
-Cell user_proj_example (0) disconnected node: la_oenb[1]
-Cell user_proj_example (0) disconnected node: la_oenb[20]
-Cell user_proj_example (0) disconnected node: la_oenb[21]
-Cell user_proj_example (0) disconnected node: la_oenb[22]
-Cell user_proj_example (0) disconnected node: la_oenb[23]
-Cell user_proj_example (0) disconnected node: la_oenb[24]
-Cell user_proj_example (0) disconnected node: la_oenb[25]
-Cell user_proj_example (0) disconnected node: la_oenb[26]
-Cell user_proj_example (0) disconnected node: la_oenb[27]
-Cell user_proj_example (0) disconnected node: la_oenb[28]
-Cell user_proj_example (0) disconnected node: la_oenb[29]
-Cell user_proj_example (0) disconnected node: la_oenb[2]
-Cell user_proj_example (0) disconnected node: la_oenb[30]
-Cell user_proj_example (0) disconnected node: la_oenb[31]
-Cell user_proj_example (0) disconnected node: la_oenb[32]
-Cell user_proj_example (0) disconnected node: la_oenb[33]
-Cell user_proj_example (0) disconnected node: la_oenb[34]
-Cell user_proj_example (0) disconnected node: la_oenb[35]
-Cell user_proj_example (0) disconnected node: la_oenb[36]
-Cell user_proj_example (0) disconnected node: la_oenb[37]
-Cell user_proj_example (0) disconnected node: la_oenb[38]
-Cell user_proj_example (0) disconnected node: la_oenb[39]
-Cell user_proj_example (0) disconnected node: la_oenb[3]
-Cell user_proj_example (0) disconnected node: la_oenb[40]
-Cell user_proj_example (0) disconnected node: la_oenb[41]
-Cell user_proj_example (0) disconnected node: la_oenb[42]
-Cell user_proj_example (0) disconnected node: la_oenb[43]
-Cell user_proj_example (0) disconnected node: la_oenb[44]
-Cell user_proj_example (0) disconnected node: la_oenb[45]
-Cell user_proj_example (0) disconnected node: la_oenb[46]
-Cell user_proj_example (0) disconnected node: la_oenb[47]
-Cell user_proj_example (0) disconnected node: la_oenb[48]
-Cell user_proj_example (0) disconnected node: la_oenb[49]
-Cell user_proj_example (0) disconnected node: la_oenb[4]
-Cell user_proj_example (0) disconnected node: la_oenb[50]
-Cell user_proj_example (0) disconnected node: la_oenb[51]
-Cell user_proj_example (0) disconnected node: la_oenb[52]
-Cell user_proj_example (0) disconnected node: la_oenb[53]
-Cell user_proj_example (0) disconnected node: la_oenb[54]
-Cell user_proj_example (0) disconnected node: la_oenb[55]
-Cell user_proj_example (0) disconnected node: la_oenb[56]
-Cell user_proj_example (0) disconnected node: la_oenb[57]
-Cell user_proj_example (0) disconnected node: la_oenb[58]
-Cell user_proj_example (0) disconnected node: la_oenb[59]
-Cell user_proj_example (0) disconnected node: la_oenb[5]
-Cell user_proj_example (0) disconnected node: la_oenb[60]
-Cell user_proj_example (0) disconnected node: la_oenb[61]
-Cell user_proj_example (0) disconnected node: la_oenb[62]
-Cell user_proj_example (0) disconnected node: la_oenb[63]
-Cell user_proj_example (0) disconnected node: la_oenb[64]
-Cell user_proj_example (0) disconnected node: la_oenb[65]
-Cell user_proj_example (0) disconnected node: la_oenb[66]
-Cell user_proj_example (0) disconnected node: la_oenb[67]
-Cell user_proj_example (0) disconnected node: la_oenb[68]
-Cell user_proj_example (0) disconnected node: la_oenb[69]
-Cell user_proj_example (0) disconnected node: la_oenb[6]
-Cell user_proj_example (0) disconnected node: la_oenb[70]
-Cell user_proj_example (0) disconnected node: la_oenb[71]
-Cell user_proj_example (0) disconnected node: la_oenb[72]
-Cell user_proj_example (0) disconnected node: la_oenb[73]
-Cell user_proj_example (0) disconnected node: la_oenb[74]
-Cell user_proj_example (0) disconnected node: la_oenb[75]
-Cell user_proj_example (0) disconnected node: la_oenb[76]
-Cell user_proj_example (0) disconnected node: la_oenb[77]
-Cell user_proj_example (0) disconnected node: la_oenb[78]
-Cell user_proj_example (0) disconnected node: la_oenb[79]
-Cell user_proj_example (0) disconnected node: la_oenb[7]
-Cell user_proj_example (0) disconnected node: la_oenb[80]
-Cell user_proj_example (0) disconnected node: la_oenb[81]
-Cell user_proj_example (0) disconnected node: la_oenb[82]
-Cell user_proj_example (0) disconnected node: la_oenb[83]
-Cell user_proj_example (0) disconnected node: la_oenb[84]
-Cell user_proj_example (0) disconnected node: la_oenb[85]
-Cell user_proj_example (0) disconnected node: la_oenb[86]
-Cell user_proj_example (0) disconnected node: la_oenb[87]
-Cell user_proj_example (0) disconnected node: la_oenb[88]
-Cell user_proj_example (0) disconnected node: la_oenb[89]
-Cell user_proj_example (0) disconnected node: la_oenb[8]
-Cell user_proj_example (0) disconnected node: la_oenb[90]
-Cell user_proj_example (0) disconnected node: la_oenb[91]
-Cell user_proj_example (0) disconnected node: la_oenb[92]
-Cell user_proj_example (0) disconnected node: la_oenb[93]
-Cell user_proj_example (0) disconnected node: la_oenb[94]
-Cell user_proj_example (0) disconnected node: la_oenb[95]
-Cell user_proj_example (0) disconnected node: la_oenb[96]
-Cell user_proj_example (0) disconnected node: la_oenb[97]
-Cell user_proj_example (0) disconnected node: la_oenb[98]
-Cell user_proj_example (0) disconnected node: la_oenb[99]
-Cell user_proj_example (0) disconnected node: la_oenb[9]
-Cell user_proj_example (0) disconnected node: vccd1
-Cell user_proj_example (0) disconnected node: vssd1
-Cell user_proj_example (0) disconnected node: wb_clk_i
-Cell user_proj_example (0) disconnected node: wb_rst_i
-Cell user_proj_example (0) disconnected node: wbs_ack_o
-Cell user_proj_example (0) disconnected node: wbs_adr_i[0]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[10]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[11]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[12]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[13]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[14]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[15]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[16]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[17]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[18]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[19]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[1]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[20]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[21]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[22]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[23]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[24]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[25]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[26]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[27]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[28]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[29]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[2]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[30]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[31]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[3]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[4]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[5]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[6]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[7]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[8]
-Cell user_proj_example (0) disconnected node: wbs_adr_i[9]
-Cell user_proj_example (0) disconnected node: wbs_cyc_i
-Cell user_proj_example (0) disconnected node: wbs_dat_i[0]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[10]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[11]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[12]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[13]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[14]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[15]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[16]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[17]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[18]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[19]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[1]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[20]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[21]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[22]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[23]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[24]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[25]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[26]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[27]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[28]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[29]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[2]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[30]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[31]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[3]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[4]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[5]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[6]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[7]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[8]
-Cell user_proj_example (0) disconnected node: wbs_dat_i[9]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[0]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[10]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[11]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[12]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[13]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[14]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[15]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[16]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[17]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[18]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[19]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[1]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[20]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[21]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[22]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[23]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[24]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[25]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[26]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[27]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[28]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[29]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[2]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[30]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[31]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[3]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[4]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[5]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[6]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[7]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[8]
-Cell user_proj_example (0) disconnected node: wbs_dat_o[9]
-Cell user_proj_example (0) disconnected node: wbs_sel_i[0]
-Cell user_proj_example (0) disconnected node: wbs_sel_i[1]
-Cell user_proj_example (0) disconnected node: wbs_sel_i[2]
-Cell user_proj_example (0) disconnected node: wbs_sel_i[3]
-Cell user_proj_example (0) disconnected node: wbs_stb_i
-Cell user_proj_example (0) disconnected node: wbs_we_i
+Circuit 1 cell sky130_fd_pr__pfet_01v8_hvt and Circuit 2 cell sky130_fd_pr__pfet_01v8_hvt are black boxes.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8_hvt     |Circuit 2: sky130_fd_pr__pfet_01v8_hvt     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8_hvt and sky130_fd_pr__pfet_01v8_hvt are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__decap_6     |Circuit 2: sky130_fd_sc_hd__decap_6        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__decap_6     |Circuit 2: sky130_fd_sc_hd__decap_6        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__decap_6 and sky130_fd_sc_hd__decap_6 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_ef_sc_hd__decap_12    |Circuit 2: sky130_ef_sc_hd__decap_12       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_ef_sc_hd__decap_12    |Circuit 2: sky130_ef_sc_hd__decap_12       
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_ef_sc_hd__decap_12 and sky130_ef_sc_hd__decap_12 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__decap_4     |Circuit 2: sky130_fd_sc_hd__decap_4        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__decap_4     |Circuit 2: sky130_fd_sc_hd__decap_4        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__decap_4 and sky130_fd_sc_hd__decap_4 are equivalent.
+
+Cell YP_sky130_fd_sc_hd__diode_2 (0) disconnected node: VGND
+Cell YP_sky130_fd_sc_hd__diode_2 (0) disconnected node: VPWR
+Cell YP_sky130_fd_sc_hd__diode_2 (0) disconnected node: VPB
+Cell sky130_fd_sc_hd__diode_2 (1) disconnected node: VGND
+Cell sky130_fd_sc_hd__diode_2 (1) disconnected node: VPB
+Cell sky130_fd_sc_hd__diode_2 (1) disconnected node: VPWR
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__diode_2     |Circuit 2: sky130_fd_sc_hd__diode_2        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__diode_pw2nd_05v5 (1)         |sky130_fd_pr__diode_pw2nd_05v5 (1)         
+Number of devices: 1                       |Number of devices: 1                       
+Number of nets: 2                          |Number of nets: 2                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__diode_2     |Circuit 2: sky130_fd_sc_hd__diode_2        
+-------------------------------------------|-------------------------------------------
+VNB                                        |VNB                                        
+DIODE                                      |DIODE                                      
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__diode_2 and sky130_fd_sc_hd__diode_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__buf_1       |Circuit 2: sky130_fd_sc_hd__buf_1          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__buf_1       |Circuit 2: sky130_fd_sc_hd__buf_1          
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+X                                          |X                                          
+VNB                                        |VNB                                        
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__buf_1 and sky130_fd_sc_hd__buf_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__decap_3     |Circuit 2: sky130_fd_sc_hd__decap_3        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__decap_3     |Circuit 2: sky130_fd_sc_hd__decap_3        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__decap_3 and sky130_fd_sc_hd__decap_3 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__decap_8     |Circuit 2: sky130_fd_sc_hd__decap_8        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__decap_8     |Circuit 2: sky130_fd_sc_hd__decap_8        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__decap_8 and sky130_fd_sc_hd__decap_8 are equivalent.
+
+Class YP_sky130_fd_sc_hd__dfxtp_2 (0):  Merged 2 parallel devices.
+Class sky130_fd_sc_hd__dfxtp_2 (1):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__dfxtp_2     |Circuit 2: sky130_fd_sc_hd__dfxtp_2        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (13->12)           |sky130_fd_pr__nfet_01v8 (13->12)           
+sky130_fd_pr__pfet_01v8_hvt (13->12)       |sky130_fd_pr__pfet_01v8_hvt (13->12)       
+Number of devices: 24                      |Number of devices: 24                      
+Number of nets: 18                         |Number of nets: 18                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__dfxtp_2     |Circuit 2: sky130_fd_sc_hd__dfxtp_2        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+D                                          |D                                          
+Q                                          |Q                                          
+CLK                                        |CLK                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__dfxtp_2 and sky130_fd_sc_hd__dfxtp_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__nand2_1     |Circuit 2: sky130_fd_sc_hd__nand2_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__nand2_1     |Circuit 2: sky130_fd_sc_hd__nand2_1        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+Y                                          |Y                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+B                                          |B                                          
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__nand2_1 and sky130_fd_sc_hd__nand2_1 are equivalent.
+
+Cell YP_sky130_fd_sc_hd__conb_1 (0) disconnected node: VPB
+Cell YP_sky130_fd_sc_hd__conb_1 (0) disconnected node: VNB
+Cell sky130_fd_sc_hd__conb_1 (1) disconnected node: VNB
+Cell sky130_fd_sc_hd__conb_1 (1) disconnected node: VPB
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__conb_1      |Circuit 2: sky130_fd_sc_hd__conb_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__res_generic_po (2)           |sky130_fd_pr__res_generic_po (2)           
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 4                          |Number of nets: 4                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__conb_1      |Circuit 2: sky130_fd_sc_hd__conb_1         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+LO                                         |LO                                         
+HI                                         |HI                                         
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__conb_1 and sky130_fd_sc_hd__conb_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__and3_1      |Circuit 2: sky130_fd_sc_hd__and3_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (4)            |sky130_fd_pr__pfet_01v8_hvt (4)            
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__and3_1      |Circuit 2: sky130_fd_sc_hd__and3_1         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+X                                          |X                                          
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__and3_1 and sky130_fd_sc_hd__and3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__dlygate4sd3 |Circuit 2: sky130_fd_sc_hd__dlygate4sd3_1  
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (4)            |sky130_fd_pr__pfet_01v8_hvt (4)            
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__dlygate4sd3 |Circuit 2: sky130_fd_sc_hd__dlygate4sd3_1  
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+X                                          |X                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__dlygate4sd3_1 and sky130_fd_sc_hd__dlygate4sd3_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__buf_12 (0):  Merged 28 parallel devices.
+Class sky130_fd_sc_hd__buf_12 (1):  Merged 28 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__buf_12      |Circuit 2: sky130_fd_sc_hd__buf_12         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (16->2)            |sky130_fd_pr__nfet_01v8 (16->2)            
+sky130_fd_pr__pfet_01v8_hvt (16->2)        |sky130_fd_pr__pfet_01v8_hvt (16->2)        
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__buf_12      |Circuit 2: sky130_fd_sc_hd__buf_12         
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__buf_12 and sky130_fd_sc_hd__buf_12 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__nor2_1      |Circuit 2: sky130_fd_sc_hd__nor2_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__nor2_1      |Circuit 2: sky130_fd_sc_hd__nor2_1         
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+B                                          |B                                          
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__nor2_1 and sky130_fd_sc_hd__nor2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__or2_1       |Circuit 2: sky130_fd_sc_hd__or2_1          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__or2_1       |Circuit 2: sky130_fd_sc_hd__or2_1          
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+X                                          |X                                          
+B                                          |B                                          
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__or2_1 and sky130_fd_sc_hd__or2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__a31o_1      |Circuit 2: sky130_fd_sc_hd__a31o_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (5)            |sky130_fd_pr__pfet_01v8_hvt (5)            
+sky130_fd_pr__nfet_01v8 (5)                |sky130_fd_pr__nfet_01v8 (5)                
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__a31o_1      |Circuit 2: sky130_fd_sc_hd__a31o_1         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+B1                                         |B1                                         
+X                                          |X                                          
+A2                                         |A2                                         
+A1                                         |A1                                         
+A3                                         |A3                                         
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__a31o_1 and sky130_fd_sc_hd__a31o_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__and4_1      |Circuit 2: sky130_fd_sc_hd__and4_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (5)            |sky130_fd_pr__pfet_01v8_hvt (5)            
+sky130_fd_pr__nfet_01v8 (5)                |sky130_fd_pr__nfet_01v8 (5)                
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__and4_1      |Circuit 2: sky130_fd_sc_hd__and4_1         
+-------------------------------------------|-------------------------------------------
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+X                                          |X                                          
+D                                          |D                                          
+B                                          |B                                          
+C                                          |C                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__and4_1 and sky130_fd_sc_hd__and4_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__and2b_1     |Circuit 2: sky130_fd_sc_hd__and2b_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (4)            |sky130_fd_pr__pfet_01v8_hvt (4)            
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__and2b_1     |Circuit 2: sky130_fd_sc_hd__and2b_1        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+B                                          |B                                          
+X                                          |X                                          
+A_N                                        |A_N                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__and2b_1 and sky130_fd_sc_hd__and2b_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__o21ba_1     |Circuit 2: sky130_fd_sc_hd__o21ba_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (5)                |sky130_fd_pr__nfet_01v8 (5)                
+sky130_fd_pr__pfet_01v8_hvt (5)            |sky130_fd_pr__pfet_01v8_hvt (5)            
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__o21ba_1     |Circuit 2: sky130_fd_sc_hd__o21ba_1        
+-------------------------------------------|-------------------------------------------
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+A2                                         |A2                                         
+B1_N                                       |B1_N                                       
+A1                                         |A1                                         
+X                                          |X                                          
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__o21ba_1 and sky130_fd_sc_hd__o21ba_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__clkinv_2 (0):  Merged 3 parallel devices.
+Class sky130_fd_sc_hd__clkinv_2 (1):  Merged 3 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__clkinv_2    |Circuit 2: sky130_fd_sc_hd__clkinv_2       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (2->1)             |sky130_fd_pr__nfet_01v8 (2->1)             
+sky130_fd_pr__pfet_01v8_hvt (3->1)         |sky130_fd_pr__pfet_01v8_hvt (3->1)         
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__clkinv_2    |Circuit 2: sky130_fd_sc_hd__clkinv_2       
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+Y                                          |Y                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__clkinv_2 and sky130_fd_sc_hd__clkinv_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__a21o_1      |Circuit 2: sky130_fd_sc_hd__a21o_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+sky130_fd_pr__pfet_01v8_hvt (4)            |sky130_fd_pr__pfet_01v8_hvt (4)            
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__a21o_1      |Circuit 2: sky130_fd_sc_hd__a21o_1         
+-------------------------------------------|-------------------------------------------
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+A2                                         |A2                                         
+X                                          |X                                          
+B1                                         |B1                                         
+A1                                         |A1                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__a21o_1 and sky130_fd_sc_hd__a21o_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__bufinv_16 (0):  Merged 44 parallel devices.
+Class sky130_fd_sc_hd__bufinv_16 (1):  Merged 44 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__bufinv_16   |Circuit 2: sky130_fd_sc_hd__bufinv_16      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (25->3)            |sky130_fd_pr__nfet_01v8 (25->3)            
+sky130_fd_pr__pfet_01v8_hvt (25->3)        |sky130_fd_pr__pfet_01v8_hvt (25->3)        
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__bufinv_16   |Circuit 2: sky130_fd_sc_hd__bufinv_16      
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__bufinv_16 and sky130_fd_sc_hd__bufinv_16 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__nand3_1     |Circuit 2: sky130_fd_sc_hd__nand3_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__nand3_1     |Circuit 2: sky130_fd_sc_hd__nand3_1        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+Y                                          |Y                                          
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__nand3_1 and sky130_fd_sc_hd__nand3_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__clkinv_4 (0):  Merged 8 parallel devices.
+Class sky130_fd_sc_hd__clkinv_4 (1):  Merged 8 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__clkinv_4    |Circuit 2: sky130_fd_sc_hd__clkinv_4       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (6->1)         |sky130_fd_pr__pfet_01v8_hvt (6->1)         
+sky130_fd_pr__nfet_01v8 (4->1)             |sky130_fd_pr__nfet_01v8 (4->1)             
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__clkinv_4    |Circuit 2: sky130_fd_sc_hd__clkinv_4       
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+A                                          |A                                          
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__clkinv_4 and sky130_fd_sc_hd__clkinv_4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__mux2_1      |Circuit 2: sky130_fd_sc_hd__mux2_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (6)            |sky130_fd_pr__pfet_01v8_hvt (6)            
+sky130_fd_pr__nfet_01v8 (6)                |sky130_fd_pr__nfet_01v8 (6)                
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__mux2_1      |Circuit 2: sky130_fd_sc_hd__mux2_1         
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+A0                                         |A0                                         
+A1                                         |A1                                         
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+S                                          |S                                          
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__mux2_1 and sky130_fd_sc_hd__mux2_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__clkbuf_8 (0):  Merged 16 parallel devices.
+Class sky130_fd_sc_hd__clkbuf_8 (1):  Merged 16 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__clkbuf_8    |Circuit 2: sky130_fd_sc_hd__clkbuf_8       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (10->2)        |sky130_fd_pr__pfet_01v8_hvt (10->2)        
+sky130_fd_pr__nfet_01v8 (10->2)            |sky130_fd_pr__nfet_01v8 (10->2)            
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__clkbuf_8    |Circuit 2: sky130_fd_sc_hd__clkbuf_8       
+-------------------------------------------|-------------------------------------------
+X                                          |X                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__clkbuf_8 and sky130_fd_sc_hd__clkbuf_8 are equivalent.
+
+Class YP_sky130_fd_sc_hd__inv_2 (0):  Merged 2 parallel devices.
+Class sky130_fd_sc_hd__inv_2 (1):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__inv_2       |Circuit 2: sky130_fd_sc_hd__inv_2          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2->1)         |sky130_fd_pr__pfet_01v8_hvt (2->1)         
+sky130_fd_pr__nfet_01v8 (2->1)             |sky130_fd_pr__nfet_01v8 (2->1)             
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__inv_2       |Circuit 2: sky130_fd_sc_hd__inv_2          
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+Y                                          |Y                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__inv_2 and sky130_fd_sc_hd__inv_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__dfxtp_1     |Circuit 2: sky130_fd_sc_hd__dfxtp_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (12)               |sky130_fd_pr__nfet_01v8 (12)               
+sky130_fd_pr__pfet_01v8_hvt (12)           |sky130_fd_pr__pfet_01v8_hvt (12)           
+Number of devices: 24                      |Number of devices: 24                      
+Number of nets: 18                         |Number of nets: 18                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__dfxtp_1     |Circuit 2: sky130_fd_sc_hd__dfxtp_1        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+D                                          |D                                          
+Q                                          |Q                                          
+CLK                                        |CLK                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__dfxtp_1 and sky130_fd_sc_hd__dfxtp_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__clkbuf_16 (0):  Merged 36 parallel devices.
+Class sky130_fd_sc_hd__clkbuf_16 (1):  Merged 36 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__clkbuf_16   |Circuit 2: sky130_fd_sc_hd__clkbuf_16      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (20->2)        |sky130_fd_pr__pfet_01v8_hvt (20->2)        
+sky130_fd_pr__nfet_01v8 (20->2)            |sky130_fd_pr__nfet_01v8 (20->2)            
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__clkbuf_16   |Circuit 2: sky130_fd_sc_hd__clkbuf_16      
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+X                                          |X                                          
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__clkbuf_16 and sky130_fd_sc_hd__clkbuf_16 are equivalent.
+
+Class YP_sky130_fd_sc_hd__clkbuf_2 (0):  Merged 2 parallel devices.
+Class sky130_fd_sc_hd__clkbuf_2 (1):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__clkbuf_2    |Circuit 2: sky130_fd_sc_hd__clkbuf_2       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (3->2)         |sky130_fd_pr__pfet_01v8_hvt (3->2)         
+sky130_fd_pr__nfet_01v8 (3->2)             |sky130_fd_pr__nfet_01v8 (3->2)             
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__clkbuf_2    |Circuit 2: sky130_fd_sc_hd__clkbuf_2       
+-------------------------------------------|-------------------------------------------
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+X                                          |X                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__clkbuf_2 and sky130_fd_sc_hd__clkbuf_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__clkbuf_1    |Circuit 2: sky130_fd_sc_hd__clkbuf_1       
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 7                          |Number of nets: 7                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__clkbuf_1    |Circuit 2: sky130_fd_sc_hd__clkbuf_1       
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+A                                          |A                                          
+VNB                                        |VNB                                        
+X                                          |X                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__clkbuf_1 and sky130_fd_sc_hd__clkbuf_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__dfxtp_4 (0):  Merged 6 parallel devices.
+Class sky130_fd_sc_hd__dfxtp_4 (1):  Merged 6 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__dfxtp_4     |Circuit 2: sky130_fd_sc_hd__dfxtp_4        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (15->12)       |sky130_fd_pr__pfet_01v8_hvt (15->12)       
+sky130_fd_pr__nfet_01v8 (15->12)           |sky130_fd_pr__nfet_01v8 (15->12)           
+Number of devices: 24                      |Number of devices: 24                      
+Number of nets: 18                         |Number of nets: 18                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__dfxtp_4     |Circuit 2: sky130_fd_sc_hd__dfxtp_4        
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+Q                                          |Q                                          
+D                                          |D                                          
+CLK                                        |CLK                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__dfxtp_4 and sky130_fd_sc_hd__dfxtp_4 are equivalent.
+
+Class YP_sky130_fd_sc_hd__and4_4 (0):  Merged 6 parallel devices.
+Class sky130_fd_sc_hd__and4_4 (1):  Merged 6 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__and4_4      |Circuit 2: sky130_fd_sc_hd__and4_4         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (8->5)         |sky130_fd_pr__pfet_01v8_hvt (8->5)         
+sky130_fd_pr__nfet_01v8 (8->5)             |sky130_fd_pr__nfet_01v8 (8->5)             
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__and4_4      |Circuit 2: sky130_fd_sc_hd__and4_4         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+X                                          |X                                          
+C                                          |C                                          
+D                                          |D                                          
+B                                          |B                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__and4_4 and sky130_fd_sc_hd__and4_4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__nor3_1      |Circuit 2: sky130_fd_sc_hd__nor3_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__nor3_1      |Circuit 2: sky130_fd_sc_hd__nor3_1         
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+A                                          |A                                          
+B                                          |B                                          
+C                                          |C                                          
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__nor3_1 and sky130_fd_sc_hd__nor3_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__nor4b_1     |Circuit 2: sky130_fd_sc_hd__nor4b_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (5)                |sky130_fd_pr__nfet_01v8 (5)                
+sky130_fd_pr__pfet_01v8_hvt (5)            |sky130_fd_pr__pfet_01v8_hvt (5)            
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__nor4b_1     |Circuit 2: sky130_fd_sc_hd__nor4b_1        
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+D_N                                        |D_N                                        
+A                                          |A                                          
+C                                          |C                                          
+B                                          |B                                          
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__nor4b_1 and sky130_fd_sc_hd__nor4b_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__nand4_1     |Circuit 2: sky130_fd_sc_hd__nand4_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (4)            |sky130_fd_pr__pfet_01v8_hvt (4)            
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__nand4_1     |Circuit 2: sky130_fd_sc_hd__nand4_1        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+A                                          |A                                          
+C                                          |C                                          
+B                                          |B                                          
+D                                          |D                                          
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__nand4_1 and sky130_fd_sc_hd__nand4_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__a21oi_1     |Circuit 2: sky130_fd_sc_hd__a21oi_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__a21oi_1     |Circuit 2: sky130_fd_sc_hd__a21oi_1        
+-------------------------------------------|-------------------------------------------
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+Y                                          |Y                                          
+A2                                         |A2                                         
+VGND                                       |VGND                                       
+A1                                         |A1                                         
+VPWR                                       |VPWR                                       
+B1                                         |B1                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__a21oi_1 and sky130_fd_sc_hd__a21oi_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__and4_2 (0):  Merged 2 parallel devices.
+Class sky130_fd_sc_hd__and4_2 (1):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__and4_2      |Circuit 2: sky130_fd_sc_hd__and4_2         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (6->5)             |sky130_fd_pr__nfet_01v8 (6->5)             
+sky130_fd_pr__pfet_01v8_hvt (6->5)         |sky130_fd_pr__pfet_01v8_hvt (6->5)         
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 13                         |Number of nets: 13                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__and4_2      |Circuit 2: sky130_fd_sc_hd__and4_2         
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+VGND                                       |VGND                                       
+X                                          |X                                          
+A                                          |A                                          
+C                                          |C                                          
+B                                          |B                                          
+D                                          |D                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__and4_2 and sky130_fd_sc_hd__and4_2 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__o21a_1      |Circuit 2: sky130_fd_sc_hd__o21a_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (4)            |sky130_fd_pr__pfet_01v8_hvt (4)            
+sky130_fd_pr__nfet_01v8 (4)                |sky130_fd_pr__nfet_01v8 (4)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__o21a_1      |Circuit 2: sky130_fd_sc_hd__o21a_1         
+-------------------------------------------|-------------------------------------------
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+A1                                         |A1                                         
+B1                                         |B1                                         
+X                                          |X                                          
+A2                                         |A2                                         
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__o21a_1 and sky130_fd_sc_hd__o21a_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__and3b_1     |Circuit 2: sky130_fd_sc_hd__and3b_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (5)                |sky130_fd_pr__nfet_01v8 (5)                
+sky130_fd_pr__pfet_01v8_hvt (5)            |sky130_fd_pr__pfet_01v8_hvt (5)            
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 12                         |Number of nets: 12                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__and3b_1     |Circuit 2: sky130_fd_sc_hd__and3b_1        
+-------------------------------------------|-------------------------------------------
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+X                                          |X                                          
+A_N                                        |A_N                                        
+C                                          |C                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__and3b_1 and sky130_fd_sc_hd__and3b_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__and2_1      |Circuit 2: sky130_fd_sc_hd__and2_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (3)            |sky130_fd_pr__pfet_01v8_hvt (3)            
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 9                          |Number of nets: 9                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__and2_1      |Circuit 2: sky130_fd_sc_hd__and2_1         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+X                                          |X                                          
+A                                          |A                                          
+B                                          |B                                          
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__and2_1 and sky130_fd_sc_hd__and2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__and4b_1     |Circuit 2: sky130_fd_sc_hd__and4b_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (6)                |sky130_fd_pr__nfet_01v8 (6)                
+sky130_fd_pr__pfet_01v8_hvt (6)            |sky130_fd_pr__pfet_01v8_hvt (6)            
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__and4b_1     |Circuit 2: sky130_fd_sc_hd__and4b_1        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VNB                                        |VNB                                        
+X                                          |X                                          
+D                                          |D                                          
+A_N                                        |A_N                                        
+C                                          |C                                          
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__and4b_1 and sky130_fd_sc_hd__and4b_1 are equivalent.
+
+Class YP_sky130_fd_sc_hd__clkinv_16 (0):  Merged 38 parallel devices.
+Class sky130_fd_sc_hd__clkinv_16 (1):  Merged 38 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__clkinv_16   |Circuit 2: sky130_fd_sc_hd__clkinv_16      
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (16->1)            |sky130_fd_pr__nfet_01v8 (16->1)            
+sky130_fd_pr__pfet_01v8_hvt (24->1)        |sky130_fd_pr__pfet_01v8_hvt (24->1)        
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__clkinv_16   |Circuit 2: sky130_fd_sc_hd__clkinv_16      
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__clkinv_16 and sky130_fd_sc_hd__clkinv_16 are equivalent.
+
+Class YP_sky130_fd_sc_hd__mux2_4 (0):  Merged 6 parallel devices.
+Class sky130_fd_sc_hd__mux2_4 (1):  Merged 6 parallel devices.
+Subcircuit summary:
+Circuit 1: YP_sky130_fd_sc_hd__mux2_4      |Circuit 2: sky130_fd_sc_hd__mux2_4         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (9->6)         |sky130_fd_pr__pfet_01v8_hvt (9->6)         
+sky130_fd_pr__nfet_01v8 (9->6)             |sky130_fd_pr__nfet_01v8 (9->6)             
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 14                         |Number of nets: 14                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: YP_sky130_fd_sc_hd__mux2_4      |Circuit 2: sky130_fd_sc_hd__mux2_4         
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+S                                          |S                                          
+VNB                                        |VNB                                        
+VPB                                        |VPB                                        
+X                                          |X                                          
+A0                                         |A0                                         
+A1                                         |A1                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes YP_sky130_fd_sc_hd__mux2_4 and sky130_fd_sc_hd__mux2_4 are equivalent.
+
+Circuit 2 cell user_proj_example is a black box; will not flatten Circuit 1
+Class user_proj_example (0):  Merged 176361 parallel devices.
 
 Subcircuit pins:
 Circuit 1: user_proj_example               |Circuit 2: user_proj_example               
@@ -553,8 +1126,30 @@ io_in[12]                                  |io_in[12]
 io_in[13]                                  |io_in[13]                                  
 io_in[14]                                  |io_in[14]                                  
 io_in[15]                                  |io_in[15]                                  
+io_in[16]                                  |io_in[16]                                  
+io_in[17]                                  |io_in[17]                                  
+io_in[18]                                  |io_in[18]                                  
+io_in[19]                                  |io_in[19]                                  
 io_in[1]                                   |io_in[1]                                   
+io_in[20]                                  |io_in[20]                                  
+io_in[21]                                  |io_in[21]                                  
+io_in[22]                                  |io_in[22]                                  
+io_in[23]                                  |io_in[23]                                  
+io_in[24]                                  |io_in[24]                                  
+io_in[25]                                  |io_in[25]                                  
+io_in[26]                                  |io_in[26]                                  
+io_in[27]                                  |io_in[27]                                  
+io_in[28]                                  |io_in[28]                                  
+io_in[29]                                  |io_in[29]                                  
 io_in[2]                                   |io_in[2]                                   
+io_in[30]                                  |io_in[30]                                  
+io_in[31]                                  |io_in[31]                                  
+io_in[32]                                  |io_in[32]                                  
+io_in[33]                                  |io_in[33]                                  
+io_in[34]                                  |io_in[34]                                  
+io_in[35]                                  |io_in[35]                                  
+io_in[36]                                  |io_in[36]                                  
+io_in[37]                                  |io_in[37]                                  
 io_in[3]                                   |io_in[3]                                   
 io_in[4]                                   |io_in[4]                                   
 io_in[5]                                   |io_in[5]                                   
@@ -569,8 +1164,30 @@ io_oeb[12]                                 |io_oeb[12]
 io_oeb[13]                                 |io_oeb[13]                                 
 io_oeb[14]                                 |io_oeb[14]                                 
 io_oeb[15]                                 |io_oeb[15]                                 
+io_oeb[16]                                 |io_oeb[16]                                 
+io_oeb[17]                                 |io_oeb[17]                                 
+io_oeb[18]                                 |io_oeb[18]                                 
+io_oeb[19]                                 |io_oeb[19]                                 
 io_oeb[1]                                  |io_oeb[1]                                  
+io_oeb[20]                                 |io_oeb[20]                                 
+io_oeb[21]                                 |io_oeb[21]                                 
+io_oeb[22]                                 |io_oeb[22]                                 
+io_oeb[23]                                 |io_oeb[23]                                 
+io_oeb[24]                                 |io_oeb[24]                                 
+io_oeb[25]                                 |io_oeb[25]                                 
+io_oeb[26]                                 |io_oeb[26]                                 
+io_oeb[27]                                 |io_oeb[27]                                 
+io_oeb[28]                                 |io_oeb[28]                                 
+io_oeb[29]                                 |io_oeb[29]                                 
 io_oeb[2]                                  |io_oeb[2]                                  
+io_oeb[30]                                 |io_oeb[30]                                 
+io_oeb[31]                                 |io_oeb[31]                                 
+io_oeb[32]                                 |io_oeb[32]                                 
+io_oeb[33]                                 |io_oeb[33]                                 
+io_oeb[34]                                 |io_oeb[34]                                 
+io_oeb[35]                                 |io_oeb[35]                                 
+io_oeb[36]                                 |io_oeb[36]                                 
+io_oeb[37]                                 |io_oeb[37]                                 
 io_oeb[3]                                  |io_oeb[3]                                  
 io_oeb[4]                                  |io_oeb[4]                                  
 io_oeb[5]                                  |io_oeb[5]                                  
@@ -585,8 +1202,30 @@ io_out[12]                                 |io_out[12]
 io_out[13]                                 |io_out[13]                                 
 io_out[14]                                 |io_out[14]                                 
 io_out[15]                                 |io_out[15]                                 
+io_out[16]                                 |io_out[16]                                 
+io_out[17]                                 |io_out[17]                                 
+io_out[18]                                 |io_out[18]                                 
+io_out[19]                                 |io_out[19]                                 
 io_out[1]                                  |io_out[1]                                  
+io_out[20]                                 |io_out[20]                                 
+io_out[21]                                 |io_out[21]                                 
+io_out[22]                                 |io_out[22]                                 
+io_out[23]                                 |io_out[23]                                 
+io_out[24]                                 |io_out[24]                                 
+io_out[25]                                 |io_out[25]                                 
+io_out[26]                                 |io_out[26]                                 
+io_out[27]                                 |io_out[27]                                 
+io_out[28]                                 |io_out[28]                                 
+io_out[29]                                 |io_out[29]                                 
 io_out[2]                                  |io_out[2]                                  
+io_out[30]                                 |io_out[30]                                 
+io_out[31]                                 |io_out[31]                                 
+io_out[32]                                 |io_out[32]                                 
+io_out[33]                                 |io_out[33]                                 
+io_out[34]                                 |io_out[34]                                 
+io_out[35]                                 |io_out[35]                                 
+io_out[36]                                 |io_out[36]                                 
+io_out[37]                                 |io_out[37]                                 
 io_out[3]                                  |io_out[3]                                  
 io_out[4]                                  |io_out[4]                                  
 io_out[5]                                  |io_out[5]                                  
@@ -981,8 +1620,6 @@ la_oenb[97]                                |la_oenb[97]
 la_oenb[98]                                |la_oenb[98]                                
 la_oenb[99]                                |la_oenb[99]                                
 la_oenb[9]                                 |la_oenb[9]                                 
-vccd1                                      |vccd1                                      
-vssd1                                      |vssd1                                      
 wb_clk_i                                   |wb_clk_i                                   
 wb_rst_i                                   |wb_rst_i                                   
 wbs_ack_o                                  |wbs_ack_o                                  
@@ -1089,6 +1726,8 @@ wbs_sel_i[2]                               |wbs_sel_i[2]
 wbs_sel_i[3]                               |wbs_sel_i[3]                               
 wbs_stb_i                                  |wbs_stb_i                                  
 wbs_we_i                                   |wbs_we_i                                   
+vccd1                                      |vccd1                                      
+vssd1                                      |vssd1                                      
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes user_proj_example and user_proj_example are equivalent.
@@ -1122,86 +1761,20 @@ Cell user_project_wrapper (0) disconnected node: analog_io[6]
 Cell user_project_wrapper (0) disconnected node: analog_io[7]
 Cell user_project_wrapper (0) disconnected node: analog_io[8]
 Cell user_project_wrapper (0) disconnected node: analog_io[9]
-Cell user_project_wrapper (0) disconnected node: io_in[10]
-Cell user_project_wrapper (0) disconnected node: io_in[11]
-Cell user_project_wrapper (0) disconnected node: io_in[12]
-Cell user_project_wrapper (0) disconnected node: io_in[13]
-Cell user_project_wrapper (0) disconnected node: io_in[14]
-Cell user_project_wrapper (0) disconnected node: io_in[15]
-Cell user_project_wrapper (0) disconnected node: io_in[16]
-Cell user_project_wrapper (0) disconnected node: io_in[17]
-Cell user_project_wrapper (0) disconnected node: io_in[18]
-Cell user_project_wrapper (0) disconnected node: io_in[19]
-Cell user_project_wrapper (0) disconnected node: io_in[20]
-Cell user_project_wrapper (0) disconnected node: io_in[21]
-Cell user_project_wrapper (0) disconnected node: io_in[22]
-Cell user_project_wrapper (0) disconnected node: io_in[23]
-Cell user_project_wrapper (0) disconnected node: io_in[24]
-Cell user_project_wrapper (0) disconnected node: io_in[25]
-Cell user_project_wrapper (0) disconnected node: io_in[26]
-Cell user_project_wrapper (0) disconnected node: io_in[27]
-Cell user_project_wrapper (0) disconnected node: io_in[28]
-Cell user_project_wrapper (0) disconnected node: io_in[29]
-Cell user_project_wrapper (0) disconnected node: io_in[8]
-Cell user_project_wrapper (0) disconnected node: io_in[9]
-Cell user_project_wrapper (0) disconnected node: io_oeb[10]
-Cell user_project_wrapper (0) disconnected node: io_oeb[11]
-Cell user_project_wrapper (0) disconnected node: io_oeb[12]
-Cell user_project_wrapper (0) disconnected node: io_oeb[13]
-Cell user_project_wrapper (0) disconnected node: io_oeb[14]
-Cell user_project_wrapper (0) disconnected node: io_oeb[15]
-Cell user_project_wrapper (0) disconnected node: io_oeb[16]
-Cell user_project_wrapper (0) disconnected node: io_oeb[17]
-Cell user_project_wrapper (0) disconnected node: io_oeb[18]
-Cell user_project_wrapper (0) disconnected node: io_oeb[19]
-Cell user_project_wrapper (0) disconnected node: io_oeb[20]
-Cell user_project_wrapper (0) disconnected node: io_oeb[21]
-Cell user_project_wrapper (0) disconnected node: io_oeb[22]
-Cell user_project_wrapper (0) disconnected node: io_oeb[23]
-Cell user_project_wrapper (0) disconnected node: io_oeb[24]
-Cell user_project_wrapper (0) disconnected node: io_oeb[25]
-Cell user_project_wrapper (0) disconnected node: io_oeb[26]
-Cell user_project_wrapper (0) disconnected node: io_oeb[27]
-Cell user_project_wrapper (0) disconnected node: io_oeb[28]
-Cell user_project_wrapper (0) disconnected node: io_oeb[29]
-Cell user_project_wrapper (0) disconnected node: io_oeb[8]
-Cell user_project_wrapper (0) disconnected node: io_oeb[9]
-Cell user_project_wrapper (0) disconnected node: io_out[10]
-Cell user_project_wrapper (0) disconnected node: io_out[11]
-Cell user_project_wrapper (0) disconnected node: io_out[12]
-Cell user_project_wrapper (0) disconnected node: io_out[13]
-Cell user_project_wrapper (0) disconnected node: io_out[14]
-Cell user_project_wrapper (0) disconnected node: io_out[15]
-Cell user_project_wrapper (0) disconnected node: io_out[16]
-Cell user_project_wrapper (0) disconnected node: io_out[17]
-Cell user_project_wrapper (0) disconnected node: io_out[18]
-Cell user_project_wrapper (0) disconnected node: io_out[19]
-Cell user_project_wrapper (0) disconnected node: io_out[20]
-Cell user_project_wrapper (0) disconnected node: io_out[21]
-Cell user_project_wrapper (0) disconnected node: io_out[22]
-Cell user_project_wrapper (0) disconnected node: io_out[23]
-Cell user_project_wrapper (0) disconnected node: io_out[24]
-Cell user_project_wrapper (0) disconnected node: io_out[25]
-Cell user_project_wrapper (0) disconnected node: io_out[26]
-Cell user_project_wrapper (0) disconnected node: io_out[27]
-Cell user_project_wrapper (0) disconnected node: io_out[28]
-Cell user_project_wrapper (0) disconnected node: io_out[29]
-Cell user_project_wrapper (0) disconnected node: io_out[8]
-Cell user_project_wrapper (0) disconnected node: io_out[9]
 Cell user_project_wrapper (0) disconnected node: user_clock2
-Cell user_project_wrapper (0) disconnected node: vccd1
+Cell user_project_wrapper (0) disconnected node: vccd2
 Cell user_project_wrapper (0) disconnected node: vdda1
 Cell user_project_wrapper (0) disconnected node: vdda2
 Cell user_project_wrapper (0) disconnected node: vssa1
 Cell user_project_wrapper (0) disconnected node: vssa2
-Cell user_project_wrapper (0) disconnected node: vssd1
+Cell user_project_wrapper (0) disconnected node: vssd2
 Cell user_project_wrapper (1) disconnected node: user_clock2
 Cell user_project_wrapper (1) disconnected node: vssa2
 Cell user_project_wrapper (1) disconnected node: vdda2
 Cell user_project_wrapper (1) disconnected node: vssa1
 Cell user_project_wrapper (1) disconnected node: vdda1
-Cell user_project_wrapper (1) disconnected node: vssd1
-Cell user_project_wrapper (1) disconnected node: vccd1
+Cell user_project_wrapper (1) disconnected node: vssd2
+Cell user_project_wrapper (1) disconnected node: vccd2
 Cell user_project_wrapper (1) disconnected node: analog_io[28]
 Cell user_project_wrapper (1) disconnected node: analog_io[27]
 Cell user_project_wrapper (1) disconnected node: analog_io[26]
@@ -1231,86 +1804,20 @@ Cell user_project_wrapper (1) disconnected node: analog_io[3]
 Cell user_project_wrapper (1) disconnected node: analog_io[2]
 Cell user_project_wrapper (1) disconnected node: analog_io[1]
 Cell user_project_wrapper (1) disconnected node: analog_io[0]
-Cell user_project_wrapper (1) disconnected node: io_in[29]
-Cell user_project_wrapper (1) disconnected node: io_in[28]
-Cell user_project_wrapper (1) disconnected node: io_in[27]
-Cell user_project_wrapper (1) disconnected node: io_in[26]
-Cell user_project_wrapper (1) disconnected node: io_in[25]
-Cell user_project_wrapper (1) disconnected node: io_in[24]
-Cell user_project_wrapper (1) disconnected node: io_in[23]
-Cell user_project_wrapper (1) disconnected node: io_in[22]
-Cell user_project_wrapper (1) disconnected node: io_in[21]
-Cell user_project_wrapper (1) disconnected node: io_in[20]
-Cell user_project_wrapper (1) disconnected node: io_in[19]
-Cell user_project_wrapper (1) disconnected node: io_in[18]
-Cell user_project_wrapper (1) disconnected node: io_in[17]
-Cell user_project_wrapper (1) disconnected node: io_in[16]
-Cell user_project_wrapper (1) disconnected node: io_in[15]
-Cell user_project_wrapper (1) disconnected node: io_in[14]
-Cell user_project_wrapper (1) disconnected node: io_in[13]
-Cell user_project_wrapper (1) disconnected node: io_in[12]
-Cell user_project_wrapper (1) disconnected node: io_in[11]
-Cell user_project_wrapper (1) disconnected node: io_in[10]
-Cell user_project_wrapper (1) disconnected node: io_in[9]
-Cell user_project_wrapper (1) disconnected node: io_in[8]
-Cell user_project_wrapper (1) disconnected node: io_oeb[29]
-Cell user_project_wrapper (1) disconnected node: io_oeb[28]
-Cell user_project_wrapper (1) disconnected node: io_oeb[27]
-Cell user_project_wrapper (1) disconnected node: io_oeb[26]
-Cell user_project_wrapper (1) disconnected node: io_oeb[25]
-Cell user_project_wrapper (1) disconnected node: io_oeb[24]
-Cell user_project_wrapper (1) disconnected node: io_oeb[23]
-Cell user_project_wrapper (1) disconnected node: io_oeb[22]
-Cell user_project_wrapper (1) disconnected node: io_oeb[21]
-Cell user_project_wrapper (1) disconnected node: io_oeb[20]
-Cell user_project_wrapper (1) disconnected node: io_oeb[19]
-Cell user_project_wrapper (1) disconnected node: io_oeb[18]
-Cell user_project_wrapper (1) disconnected node: io_oeb[17]
-Cell user_project_wrapper (1) disconnected node: io_oeb[16]
-Cell user_project_wrapper (1) disconnected node: io_oeb[15]
-Cell user_project_wrapper (1) disconnected node: io_oeb[14]
-Cell user_project_wrapper (1) disconnected node: io_oeb[13]
-Cell user_project_wrapper (1) disconnected node: io_oeb[12]
-Cell user_project_wrapper (1) disconnected node: io_oeb[11]
-Cell user_project_wrapper (1) disconnected node: io_oeb[10]
-Cell user_project_wrapper (1) disconnected node: io_oeb[9]
-Cell user_project_wrapper (1) disconnected node: io_oeb[8]
-Cell user_project_wrapper (1) disconnected node: io_out[29]
-Cell user_project_wrapper (1) disconnected node: io_out[28]
-Cell user_project_wrapper (1) disconnected node: io_out[27]
-Cell user_project_wrapper (1) disconnected node: io_out[26]
-Cell user_project_wrapper (1) disconnected node: io_out[25]
-Cell user_project_wrapper (1) disconnected node: io_out[24]
-Cell user_project_wrapper (1) disconnected node: io_out[23]
-Cell user_project_wrapper (1) disconnected node: io_out[22]
-Cell user_project_wrapper (1) disconnected node: io_out[21]
-Cell user_project_wrapper (1) disconnected node: io_out[20]
-Cell user_project_wrapper (1) disconnected node: io_out[19]
-Cell user_project_wrapper (1) disconnected node: io_out[18]
-Cell user_project_wrapper (1) disconnected node: io_out[17]
-Cell user_project_wrapper (1) disconnected node: io_out[16]
-Cell user_project_wrapper (1) disconnected node: io_out[15]
-Cell user_project_wrapper (1) disconnected node: io_out[14]
-Cell user_project_wrapper (1) disconnected node: io_out[13]
-Cell user_project_wrapper (1) disconnected node: io_out[12]
-Cell user_project_wrapper (1) disconnected node: io_out[11]
-Cell user_project_wrapper (1) disconnected node: io_out[10]
-Cell user_project_wrapper (1) disconnected node: io_out[9]
-Cell user_project_wrapper (1) disconnected node: io_out[8]
 Subcircuit summary:
 Circuit 1: user_project_wrapper            |Circuit 2: user_project_wrapper            
 -------------------------------------------|-------------------------------------------
 user_proj_example (1)                      |user_proj_example (1)                      
 Number of devices: 1                       |Number of devices: 1                       
-Number of nets: 543                        |Number of nets: 543                        
+Number of nets: 609                        |Number of nets: 609                        
 ---------------------------------------------------------------------------------------
 Netlists match uniquely.
 
 Subcircuit pins:
 Circuit 1: user_project_wrapper            |Circuit 2: user_project_wrapper            
 -------------------------------------------|-------------------------------------------
-vccd2                                      |vccd2                                      
-vssd2                                      |vssd2                                      
+vccd1                                      |vccd1                                      
+vssd1                                      |vssd1                                      
 wb_clk_i                                   |wb_clk_i                                   
 wb_rst_i                                   |wb_rst_i                                   
 wbs_ack_o                                  |wbs_ack_o                                  
@@ -1325,6 +1832,28 @@ io_in[33]                                  |io_in[33]
 io_in[32]                                  |io_in[32]                                  
 io_in[31]                                  |io_in[31]                                  
 io_in[30]                                  |io_in[30]                                  
+io_in[29]                                  |io_in[29]                                  
+io_in[28]                                  |io_in[28]                                  
+io_in[27]                                  |io_in[27]                                  
+io_in[26]                                  |io_in[26]                                  
+io_in[25]                                  |io_in[25]                                  
+io_in[24]                                  |io_in[24]                                  
+io_in[23]                                  |io_in[23]                                  
+io_in[22]                                  |io_in[22]                                  
+io_in[21]                                  |io_in[21]                                  
+io_in[20]                                  |io_in[20]                                  
+io_in[19]                                  |io_in[19]                                  
+io_in[18]                                  |io_in[18]                                  
+io_in[17]                                  |io_in[17]                                  
+io_in[16]                                  |io_in[16]                                  
+io_in[15]                                  |io_in[15]                                  
+io_in[14]                                  |io_in[14]                                  
+io_in[13]                                  |io_in[13]                                  
+io_in[12]                                  |io_in[12]                                  
+io_in[11]                                  |io_in[11]                                  
+io_in[10]                                  |io_in[10]                                  
+io_in[9]                                   |io_in[9]                                   
+io_in[8]                                   |io_in[8]                                   
 io_in[7]                                   |io_in[7]                                   
 io_in[6]                                   |io_in[6]                                   
 io_in[5]                                   |io_in[5]                                   
@@ -1341,6 +1870,28 @@ io_oeb[33]                                 |io_oeb[33]
 io_oeb[32]                                 |io_oeb[32]                                 
 io_oeb[31]                                 |io_oeb[31]                                 
 io_oeb[30]                                 |io_oeb[30]                                 
+io_oeb[29]                                 |io_oeb[29]                                 
+io_oeb[28]                                 |io_oeb[28]                                 
+io_oeb[27]                                 |io_oeb[27]                                 
+io_oeb[26]                                 |io_oeb[26]                                 
+io_oeb[25]                                 |io_oeb[25]                                 
+io_oeb[24]                                 |io_oeb[24]                                 
+io_oeb[23]                                 |io_oeb[23]                                 
+io_oeb[22]                                 |io_oeb[22]                                 
+io_oeb[21]                                 |io_oeb[21]                                 
+io_oeb[20]                                 |io_oeb[20]                                 
+io_oeb[19]                                 |io_oeb[19]                                 
+io_oeb[18]                                 |io_oeb[18]                                 
+io_oeb[17]                                 |io_oeb[17]                                 
+io_oeb[16]                                 |io_oeb[16]                                 
+io_oeb[15]                                 |io_oeb[15]                                 
+io_oeb[14]                                 |io_oeb[14]                                 
+io_oeb[13]                                 |io_oeb[13]                                 
+io_oeb[12]                                 |io_oeb[12]                                 
+io_oeb[11]                                 |io_oeb[11]                                 
+io_oeb[10]                                 |io_oeb[10]                                 
+io_oeb[9]                                  |io_oeb[9]                                  
+io_oeb[8]                                  |io_oeb[8]                                  
 io_oeb[7]                                  |io_oeb[7]                                  
 io_oeb[6]                                  |io_oeb[6]                                  
 io_oeb[5]                                  |io_oeb[5]                                  
@@ -1357,6 +1908,28 @@ io_out[33]                                 |io_out[33]
 io_out[32]                                 |io_out[32]                                 
 io_out[31]                                 |io_out[31]                                 
 io_out[30]                                 |io_out[30]                                 
+io_out[29]                                 |io_out[29]                                 
+io_out[28]                                 |io_out[28]                                 
+io_out[27]                                 |io_out[27]                                 
+io_out[26]                                 |io_out[26]                                 
+io_out[25]                                 |io_out[25]                                 
+io_out[24]                                 |io_out[24]                                 
+io_out[23]                                 |io_out[23]                                 
+io_out[22]                                 |io_out[22]                                 
+io_out[21]                                 |io_out[21]                                 
+io_out[20]                                 |io_out[20]                                 
+io_out[19]                                 |io_out[19]                                 
+io_out[18]                                 |io_out[18]                                 
+io_out[17]                                 |io_out[17]                                 
+io_out[16]                                 |io_out[16]                                 
+io_out[15]                                 |io_out[15]                                 
+io_out[14]                                 |io_out[14]                                 
+io_out[13]                                 |io_out[13]                                 
+io_out[12]                                 |io_out[12]                                 
+io_out[11]                                 |io_out[11]                                 
+io_out[10]                                 |io_out[10]                                 
+io_out[9]                                  |io_out[9]                                  
+io_out[8]                                  |io_out[8]                                  
 io_out[7]                                  |io_out[7]                                  
 io_out[6]                                  |io_out[6]                                  
 io_out[5]                                  |io_out[5]                                  
@@ -1881,79 +2454,13 @@ analog_io[6]                               |analog_io[6]
 analog_io[7]                               |analog_io[7]                               
 analog_io[8]                               |analog_io[8]                               
 analog_io[9]                               |analog_io[9]                               
-io_in[10]                                  |io_in[10]                                  
-io_in[11]                                  |io_in[11]                                  
-io_in[12]                                  |io_in[12]                                  
-io_in[13]                                  |io_in[13]                                  
-io_in[14]                                  |io_in[14]                                  
-io_in[15]                                  |io_in[15]                                  
-io_in[16]                                  |io_in[16]                                  
-io_in[17]                                  |io_in[17]                                  
-io_in[18]                                  |io_in[18]                                  
-io_in[19]                                  |io_in[19]                                  
-io_in[20]                                  |io_in[20]                                  
-io_in[21]                                  |io_in[21]                                  
-io_in[22]                                  |io_in[22]                                  
-io_in[23]                                  |io_in[23]                                  
-io_in[24]                                  |io_in[24]                                  
-io_in[25]                                  |io_in[25]                                  
-io_in[26]                                  |io_in[26]                                  
-io_in[27]                                  |io_in[27]                                  
-io_in[28]                                  |io_in[28]                                  
-io_in[29]                                  |io_in[29]                                  
-io_in[8]                                   |io_in[8]                                   
-io_in[9]                                   |io_in[9]                                   
-io_oeb[10]                                 |io_oeb[10]                                 
-io_oeb[11]                                 |io_oeb[11]                                 
-io_oeb[12]                                 |io_oeb[12]                                 
-io_oeb[13]                                 |io_oeb[13]                                 
-io_oeb[14]                                 |io_oeb[14]                                 
-io_oeb[15]                                 |io_oeb[15]                                 
-io_oeb[16]                                 |io_oeb[16]                                 
-io_oeb[17]                                 |io_oeb[17]                                 
-io_oeb[18]                                 |io_oeb[18]                                 
-io_oeb[19]                                 |io_oeb[19]                                 
-io_oeb[20]                                 |io_oeb[20]                                 
-io_oeb[21]                                 |io_oeb[21]                                 
-io_oeb[22]                                 |io_oeb[22]                                 
-io_oeb[23]                                 |io_oeb[23]                                 
-io_oeb[24]                                 |io_oeb[24]                                 
-io_oeb[25]                                 |io_oeb[25]                                 
-io_oeb[26]                                 |io_oeb[26]                                 
-io_oeb[27]                                 |io_oeb[27]                                 
-io_oeb[28]                                 |io_oeb[28]                                 
-io_oeb[29]                                 |io_oeb[29]                                 
-io_oeb[8]                                  |io_oeb[8]                                  
-io_oeb[9]                                  |io_oeb[9]                                  
-io_out[10]                                 |io_out[10]                                 
-io_out[11]                                 |io_out[11]                                 
-io_out[12]                                 |io_out[12]                                 
-io_out[13]                                 |io_out[13]                                 
-io_out[14]                                 |io_out[14]                                 
-io_out[15]                                 |io_out[15]                                 
-io_out[16]                                 |io_out[16]                                 
-io_out[17]                                 |io_out[17]                                 
-io_out[18]                                 |io_out[18]                                 
-io_out[19]                                 |io_out[19]                                 
-io_out[20]                                 |io_out[20]                                 
-io_out[21]                                 |io_out[21]                                 
-io_out[22]                                 |io_out[22]                                 
-io_out[23]                                 |io_out[23]                                 
-io_out[24]                                 |io_out[24]                                 
-io_out[25]                                 |io_out[25]                                 
-io_out[26]                                 |io_out[26]                                 
-io_out[27]                                 |io_out[27]                                 
-io_out[28]                                 |io_out[28]                                 
-io_out[29]                                 |io_out[29]                                 
-io_out[8]                                  |io_out[8]                                  
-io_out[9]                                  |io_out[9]                                  
 user_clock2                                |user_clock2                                
-vccd1                                      |vccd1                                      
+vccd2                                      |vccd2                                      
 vdda1                                      |vdda1                                      
 vdda2                                      |vdda2                                      
 vssa1                                      |vssa1                                      
 vssa2                                      |vssa2                                      
-vssd1                                      |vssd1                                      
+vssd2                                      |vssd2                                      
 ---------------------------------------------------------------------------------------
 Cell pin lists are equivalent.
 Device classes user_project_wrapper and user_project_wrapper are equivalent.
