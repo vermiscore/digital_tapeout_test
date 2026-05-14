@@ -3,3 +3,4 @@ openlane/*/runs/
 __pycache__/
 precheck_results/
 venv-cocotb/
+.github/
